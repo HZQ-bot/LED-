@@ -1,0 +1,55 @@
+C251 COMPILER V5.60.0,  Timer0_Init                                                        08/12/26  21:00:01  PAGE 1   
+
+
+C251 COMPILER V5.60.0, COMPILATION OF MODULE Timer0_Init
+OBJECT MODULE PLACED IN .\Objects\Timer0_Init.obj
+COMPILER INVOKED BY: D:\keilstc32\C251\BIN\C251.EXE Timer0_Init.c XSMALL INTR2 ROM(HUGE) BROWSE DEBUG PRINT(.\Listings\T
+                    -imer0_Init.lst) OBJECT(.\Objects\Timer0_Init.obj) 
+
+stmt  level    source
+
+    1          //函数作用：定时器0的初始化20us
+    2          #include <STC32G.H>
+    3          
+    4          
+    5          
+    6          void Timer0_Init(void)          //20微秒@11.0592MHz
+    7          {
+    8   1              AUXR |= 0x80;                   //定时器时钟1T模式
+    9   1              TMOD &= 0xF0;                   //设置定时器模式
+   10   1              TL0 = 0x23;                             //设置定时初始值
+   11   1              TH0 = 0xFF;                             //设置定时初始值
+   12   1              TF0 = 0;                                //清除TF0标志
+   13   1              TR0 = 1;                                //定时器0开始计时
+   14   1              ET0 = 1;                                //使能定时器0中断
+   15   1              EA = 1;
+   16   1      }
+   17          
+   18          
+   19          //void Timer0_Isr(void) interrupt 1
+   20          //{
+   21          //}
+
+
+Module Information          Static   Overlayable
+------------------------------------------------
+  code size            =    ------     ------
+  ecode size           =        21     ------
+  data size            =    ------     ------
+  idata size           =    ------     ------
+  pdata size           =    ------     ------
+  xdata size           =    ------     ------
+  xdata-const size     =    ------     ------
+  edata size           =    ------     ------
+  bit size             =    ------     ------
+  ebit size            =    ------     ------
+  bitaddressable size  =    ------     ------
+  ebitaddressable size =    ------     ------
+  far data size        =    ------     ------
+  huge data size       =    ------     ------
+  const size           =    ------     ------
+  hconst size          =    ------     ------
+End of Module Information.
+
+
+C251 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

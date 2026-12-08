@@ -1,0 +1,36 @@
+C251 COMPILER V5.60.0,  gear                                                               01/12/26  16:51:03  PAGE 1   
+
+
+C251 COMPILER V5.60.0, COMPILATION OF MODULE gear
+OBJECT MODULE PLACED IN .\Objects\gear.obj
+COMPILER INVOKED BY: D:\keilstc32\C251\BIN\C251.EXE gear.c XSMALL INTR2 BROWSE DEBUG PRINT(.\Listings\gear.lst) OBJECT(.
+                    -\Objects\gear.obj) 
+
+stmt  level    source
+
+    1          #include <STC32G.H>
+    2          #include <S1pwm.h>
+    3          unsigned int main_gear;                         //用于主函数的挡位
+    4          volatile unsigned char counter,compare;
+    5          
+    6          void GEAR (void)
+    7          {
+    8   1                      main_gear = S1pwm();
+    9   1                      
+   10   1                      switch (main_gear)
+   11   1                      {
+   12   2                              case 0: compare = 0; break;
+   13   2                              case 1: compare = 30; break;
+   14   2                              case 2: compare = 60; break;
+   15   2                              case 3: compare = 100; break;
+   16   2      
+   17   2      
+   18   2      
+   19   2      
+   20   2      
+   21   2      
+   22   2      }
+*** ERROR C25 IN LINE 22 OF gear.c: syntax error near '<EOF>'
+*** ERROR C7 IN LINE 22 OF gear.c: compilation aborted
+
+C251 COMPILATION COMPLETE.  0 WARNING(S),  2 ERROR(S)

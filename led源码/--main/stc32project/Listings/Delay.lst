@@ -1,0 +1,61 @@
+C251 COMPILER V5.60.0,  Delay                                                              08/12/26  21:00:00  PAGE 1   
+
+
+C251 COMPILER V5.60.0, COMPILATION OF MODULE Delay
+OBJECT MODULE PLACED IN .\Objects\Delay.obj
+COMPILER INVOKED BY: D:\keilstc32\C251\BIN\C251.EXE Delay.c XSMALL INTR2 ROM(HUGE) BROWSE DEBUG PRINT(.\Listings\Delay.l
+                    -st) OBJECT(.\Objects\Delay.obj) 
+
+stmt  level    source
+
+    1          //函数功能：延时函数，单位是1ms
+    2          
+    3          
+    4          #include <intrins.h>
+    5          void Delay(int X)       //@11.0592MHz
+    6          {
+    7   1              unsigned long edata i;
+    8   1              unsigned int count = 0;
+    9   1      
+   10   1              for (count = 0; count < X; count ++)
+   11   1              {
+   12   2                      _nop_();
+   13   2                      _nop_();
+   14   2                      i = 2763UL;
+   15   2                      while (i) i--;
+   16   2              }
+   17   1              
+   18   1      }
+   19          
+   20          ////模板作用：使能定时器0的中断
+   21          //void Timer0_Isr(void) interrupt 1
+   22          //{
+   23          //      TL0 = 0xCD;                             //设置定时初始值
+   24          //      TH0 = 0xD4;                             //设置定时初始值
+   25          //      
+   26          //      
+   27          //}
+
+
+Module Information          Static   Overlayable
+------------------------------------------------
+  code size            =    ------     ------
+  ecode size           =        23     ------
+  data size            =    ------     ------
+  idata size           =    ------     ------
+  pdata size           =    ------     ------
+  xdata size           =    ------     ------
+  xdata-const size     =    ------     ------
+  edata size           =    ------     ------
+  bit size             =    ------     ------
+  ebit size            =    ------     ------
+  bitaddressable size  =    ------     ------
+  ebitaddressable size =    ------     ------
+  far data size        =    ------     ------
+  huge data size       =    ------     ------
+  const size           =    ------     ------
+  hconst size          =    ------     ------
+End of Module Information.
+
+
+C251 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

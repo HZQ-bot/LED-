@@ -1,0 +1,271 @@
+C251 COMPILER V5.60.0,  ADC_Init                                                           01/12/26  17:19:36  PAGE 1   
+
+
+C251 COMPILER V5.60.0, COMPILATION OF MODULE ADC_Init
+OBJECT MODULE PLACED IN .\Objects\ADC_Init.obj
+COMPILER INVOKED BY: D:\keilstc32\C251\BIN\C251.EXE ADC_Init.c XSMALL INTR2 BROWSE DEBUG PRINT(.\Listings\ADC_Init.lst) 
+                    -OBJECT(.\Objects\ADC_Init.obj) 
+
+stmt  level    source
+
+    1          //<<AICUBE_USER_HEADER_REMARK_BEGIN>>
+    2          ////////////////////////////////////////
+    3          // ՚Ջͭݓԃۧτݾͷ˵ķхϢ  
+    4          // τݾĻԆ: main.c
+    5          // τݾĨ˶: 
+    6          // τݾѦѾ: V1.0
+    7          // ўل݇¼:
+    8          //   1. (2026-12-01) Դݨτݾ
+    9          ////////////////////////////////////////
+   10          //<<AICUBE_USER_HEADER_REMARK_END>>
+   11          
+   12          
+   13          #include "config.h"                     //ĬɏӑѼڬstdio.hbintrins.hֈͷτݾ
+*** ERROR C318 IN LINE 13 OF ADC_Init.c: can't open file 'config.h'
+   14          
+   15          
+   16          //<<AICUBE_USER_INCLUDE_BEGIN>>
+   17          // ՚ՋͭݓԃۧͷτݾѼڬ  
+   18          //<<AICUBE_USER_INCLUDE_END>>
+   19          
+   20          
+   21          //<<AICUBE_USER_GLOBAL_DEFINE_BEGIN>>
+   22          // ՚ՋͭݓԃۧȫߖҤ֨ӥbԃ۪ۧ֨ӥӔܰگ˽ʹķ  
+   23          //<<AICUBE_USER_GLOBAL_DEFINE_END>>
+   24          
+   25          
+   26          
+   27          
+   28          ////////////////////////////////////////
+   29          // ЮĿ׷گ˽
+   30          // ɫࠚӎ˽: Ϟ
+   31          // گ˽׵ܘ: Ϟ
+   32          ////////////////////////////////////////
+   33          void main(void)
+   34          {
+   35   1          //<<AICUBE_USER_MAIN_INITIAL_BEGIN>>
+   36   1          // ՚Ջͭݓԃۧ׷گ˽Եʼۯպë  
+   37   1          //<<AICUBE_USER_MAIN_INITIAL_END>>
+   38   1      
+   39   1          SYS_Init();
+*** WARNING C140 IN LINE 39 OF ADC_Init.c: 'SYS_Init' undefined; assuming 'extern int SYS_Init()'
+   40   1      
+   41   1          //<<AICUBE_USER_MAIN_CODE_BEGIN>>
+   42   1          // ՚Ջͭݓ׷گ˽אՋѐһՎքԃۧպë  
+   43   1          //<<AICUBE_USER_MAIN_CODE_END>>
+   44   1      
+   45   1          while (1)
+   46   1          {
+   47   2              //<<AICUBE_USER_MAIN_LOOP_BEGIN>>
+   48   2              // ՚Ջͭݓ׷گ˽אԃۧ׷ѭ۷պë  
+   49   2              //<<AICUBE_USER_MAIN_LOOP_END>>
+   50   2          }
+   51   1      }
+   52          
+   53          ////////////////////////////////////////
+   54          // ϵͳԵʼۯگ˽
+   55          // ɫࠚӎ˽: Ϟ
+   56          // گ˽׵ܘ: Ϟ
+C251 COMPILER V5.60.0,  ADC_Init                                                           01/12/26  17:19:36  PAGE 2   
+
+   57          ////////////////////////////////////////
+   58          void SYS_Init(void)
+   59          {
+*** ERROR C53 IN LINE 59 OF ADC_Init.c: redefinition of 'SYS_Init': different return types
+   60   1          EnableAccessXFR();                  //ʹŜ؃ϊ)չXFR
+*** WARNING C140 IN LINE 60 OF ADC_Init.c: 'EnableAccessXFR' undefined; assuming 'extern int EnableAccessXFR()'
+   61   1          AccessCodeFastest();                //ʨ׃خ̙ࠬ׈؃ϊԌѲպë
+*** WARNING C140 IN LINE 61 OF ADC_Init.c: 'AccessCodeFastest' undefined; assuming 'extern int AccessCodeFastest()'
+   62   1          AccessIXramSpeed(1);                //ʨ׃؃ϊŚҿXDATAք̙׈èɧڻһʹŜDMAìࠉݫӎ˽ʨ׃Ϊ0é
+*** WARNING C140 IN LINE 62 OF ADC_Init.c: 'AccessIXramSpeed' undefined; assuming 'extern int AccessIXramSpeed()'
+*** WARNING C95 IN LINE 62 OF ADC_Init.c: 'AccessIXramSpeed': too many actual parameters
+   63   1          IAP_SetTimeBase();                  //ʨ׃IAPֈսӎ˽,Ӻʺ1usʱܹ
+*** WARNING C140 IN LINE 63 OF ADC_Init.c: 'IAP_SetTimeBase' undefined; assuming 'extern int IAP_SetTimeBase()'
+   64   1      
+   65   1          //<<AICUBE_USER_PREINITIAL_CODE_BEGIN>>
+   66   1          // ՚ՋͭݓԃۧԤԵʼۯպë  
+   67   1          //<<AICUBE_USER_PREINITIAL_CODE_END>>
+   68   1      
+   69   1          PORT1_Init();                       //P1ࠚԵʼۯ
+*** WARNING C140 IN LINE 69 OF ADC_Init.c: 'PORT1_Init' undefined; assuming 'extern int PORT1_Init()'
+   70   1          ADC_Init();                         //ADCԵʼۯ
+*** WARNING C140 IN LINE 70 OF ADC_Init.c: 'ADC_Init' undefined; assuming 'extern int ADC_Init()'
+   71   1      
+   72   1          //<<AICUBE_USER_INITIAL_CODE_BEGIN>>
+   73   1          // ՚ՋͭݓԃۧԵʼۯպë  
+   74   1          //<<AICUBE_USER_INITIAL_CODE_END>>
+   75   1      }
+   76          
+   77          ////////////////////////////////////////
+   78          // ΢īғʱگ˽
+   79          // ɫࠚӎ˽: us (ʨ׃ғʱք΢īֵ)
+   80          // گ˽׵ܘ: Ϟ
+   81          ////////////////////////////////////////
+   82          void delay_us(uint16_t us)
+*** ERROR C25 IN LINE 82 OF ADC_Init.c: syntax error near 'us'
+   83          {
+*** WARNING C35 IN LINE 83 OF ADC_Init.c: 'delay_us': uses old-style declarator
+   84   1          do
+   85   1          {
+   86   2              NOP(18);                        //(MAIN_Fosc + 500000) / 1000000 - 6
+*** WARNING C140 IN LINE 86 OF ADC_Init.c: 'NOP' undefined; assuming 'extern int NOP()'
+*** WARNING C95 IN LINE 86 OF ADC_Init.c: 'NOP': too many actual parameters
+   87   2          } while (--us);
+*** ERROR C67 IN LINE 87 OF ADC_Init.c: 'us': undefined identifier
+   88   1      }
+*** WARNING C47 IN LINE 82 OF ADC_Init.c: 'uint16_t': unreferenced parameter
+   89          
+   90          
+   91          ////////////////////////////////////////
+   92          // ہīғʱگ˽
+   93          // ɫࠚӎ˽: ms (ʨ׃ғʱքہīֵ)
+   94          // گ˽׵ܘ: Ϟ
+   95          ////////////////////////////////////////
+   96          void delay_ms(uint16_t ms)
+*** ERROR C25 IN LINE 96 OF ADC_Init.c: syntax error near 'ms'
+   97          {
+*** WARNING C35 IN LINE 97 OF ADC_Init.c: 'delay_ms': uses old-style declarator
+   98   1          uint16_t i;
+*** ERROR C25 IN LINE 98 OF ADC_Init.c: syntax error near 'i'
+*** WARNING C34 IN LINE 98 OF ADC_Init.c: 'i': missing declaration specifiers
+   99   1      
+  100   1          do
+*** ERROR C25 IN LINE 100 OF ADC_Init.c: syntax error near 'do'
+  101   1          {
+  102   1              i = MAIN_Fosc / 6000;
+*** ERROR C53 IN LINE 102 OF ADC_Init.c: redefinition of 'i'
+C251 COMPILER V5.60.0,  ADC_Init                                                           01/12/26  17:19:36  PAGE 3   
+
+*** ERROR C67 IN LINE 102 OF ADC_Init.c: 'MAIN_Fosc': undefined identifier
+  103   1              while (--i);
+*** ERROR C25 IN LINE 103 OF ADC_Init.c: syntax error near 'while'
+*** ERROR C25 IN LINE 103 OF ADC_Init.c: syntax error near '--'
+*** ERROR C25 IN LINE 103 OF ADC_Init.c: syntax error near ')'
+  104   1          } while (--ms);
+*** ERROR C25 IN LINE 104 OF ADC_Init.c: syntax error near '--'
+*** ERROR C25 IN LINE 104 OF ADC_Init.c: syntax error near ')'
+  105   1      }
+  106   1      
+  107   1      ////////////////////////////////////////
+  108   1      // P1ࠚԵʼۯگ˽
+  109   1      // ɫࠚӎ˽: Ϟ
+  110   1      // گ˽׵ܘ: Ϟ
+  111   1      ////////////////////////////////////////
+  112   1      void PORT1_Init(void)
+  113   1      {
+*** ERROR C53 IN LINE 113 OF ADC_Init.c: redefinition of 'PORT1_Init': different return types
+  114   2          SetP1nInitLevelHigh(PIN_ALL);       //ʨ׃P1Եʼۯ֧ƽ
+*** ERROR C67 IN LINE 114 OF ADC_Init.c: 'PIN_ALL': undefined identifier
+*** WARNING C140 IN LINE 114 OF ADC_Init.c: 'SetP1nInitLevelHigh' undefined; assuming 'extern int SetP1nInitLevelHigh()'
+  115   2          SetP1nQuasiMode(PIN_7 | PIN_6 | PIN_5 | PIN_4 | PIN_3 | PIN_2 | PIN_0); //ʨ׃P1.7,P1.6,P1.5,P1.4,P1.
+             -3,P1.2,P1.0Ϊ׼˫вࠚģʽ
+*** ERROR C67 IN LINE 115 OF ADC_Init.c: 'PIN_7': undefined identifier
+*** ERROR C67 IN LINE 115 OF ADC_Init.c: 'PIN_6': undefined identifier
+*** ERROR C67 IN LINE 115 OF ADC_Init.c: 'PIN_5': undefined identifier
+*** ERROR C67 IN LINE 115 OF ADC_Init.c: 'PIN_4': undefined identifier
+*** ERROR C67 IN LINE 115 OF ADC_Init.c: 'PIN_3': undefined identifier
+*** ERROR C67 IN LINE 115 OF ADC_Init.c: 'PIN_2': undefined identifier
+*** ERROR C67 IN LINE 115 OF ADC_Init.c: 'PIN_0': undefined identifier
+*** WARNING C140 IN LINE 115 OF ADC_Init.c: 'SetP1nQuasiMode' undefined; assuming 'extern int SetP1nQuasiMode()'
+  116   2          SetP1nHighZInputMode(PIN_1);        //ʨ׃P1.1Ϊٟبˤɫģʽ
+*** ERROR C67 IN LINE 116 OF ADC_Init.c: 'PIN_1': undefined identifier
+*** WARNING C140 IN LINE 116 OF ADC_Init.c: 'SetP1nHighZInputMode' undefined; assuming 'extern int SetP1nHighZInputMode(
+             -)'
+  117   2      
+  118   2          DisableP1nPullUp(PIN_ALL);          //ژҕP1Śҿʏ-֧ب
+*** ERROR C67 IN LINE 118 OF ADC_Init.c: 'PIN_ALL': undefined identifier
+*** WARNING C140 IN LINE 118 OF ADC_Init.c: 'DisableP1nPullUp' undefined; assuming 'extern int DisableP1nPullUp()'
+  119   2          EnableP1nSchmitt(PIN_ALL);          //ʹŜP1ʩĜ͘ԥע
+*** ERROR C67 IN LINE 119 OF ADC_Init.c: 'PIN_ALL': undefined identifier
+*** WARNING C140 IN LINE 119 OF ADC_Init.c: 'EnableP1nSchmitt' undefined; assuming 'extern int EnableP1nSchmitt()'
+  120   2          SetP1nSlewRateNormal(PIN_ALL);      //ʨ׃P1һѣ׭ת̙׈
+*** ERROR C67 IN LINE 120 OF ADC_Init.c: 'PIN_ALL': undefined identifier
+*** WARNING C140 IN LINE 120 OF ADC_Init.c: 'SetP1nSlewRateNormal' undefined; assuming 'extern int SetP1nSlewRateNormal(
+             -)'
+  121   2          SetP1nDrivingNormal(PIN_ALL);       //ʨ׃P1һѣȽ֯Ŝf
+*** ERROR C67 IN LINE 121 OF ADC_Init.c: 'PIN_ALL': undefined identifier
+*** WARNING C140 IN LINE 121 OF ADC_Init.c: 'SetP1nDrivingNormal' undefined; assuming 'extern int SetP1nDrivingNormal()'
+  122   2          SetP1nDigitalInput(PIN_ALL);        //ʹŜP1˽ؖхۅˤɫ٦Ŝ
+*** ERROR C67 IN LINE 122 OF ADC_Init.c: 'PIN_ALL': undefined identifier
+*** WARNING C140 IN LINE 122 OF ADC_Init.c: 'SetP1nDigitalInput' undefined; assuming 'extern int SetP1nDigitalInput()'
+  123   2      
+  124   2          //<<AICUBE_USER_PORT1_INITIAL_BEGIN>>
+  125   2          // ՚ՋͭݓԃۧԵʼۯպë  
+  126   2          //<<AICUBE_USER_PORT1_INITIAL_END>>
+  127   2      }
+  128   1      
+  129   1      ////////////////////////////////////////
+  130   1      // ADCԵʼۯگ˽
+  131   1      // ɫࠚӎ˽: Ϟ
+  132   1      // گ˽׵ܘ: Ϟ
+  133   1      ////////////////////////////////////////
+  134   1      void ADC_Init(void)
+  135   1      {
+*** ERROR C53 IN LINE 135 OF ADC_Init.c: redefinition of 'ADC_Init': different return types
+C251 COMPILER V5.60.0,  ADC_Init                                                           01/12/26  17:19:36  PAGE 4   
+
+  136   2          ADC_SetClockDivider(0);             //ʨ׃ADCʱד
+*** WARNING C140 IN LINE 136 OF ADC_Init.c: 'ADC_SetClockDivider' undefined; assuming 'extern int ADC_SetClockDivider()'
+*** WARNING C95 IN LINE 136 OF ADC_Init.c: 'ADC_SetClockDivider': too many actual parameters
+  137   2          ADC_ResultRightAlign();             //ʨ׃ADCޡڻԒהǫ(12λޡڻ)
+*** WARNING C140 IN LINE 137 OF ADC_Init.c: 'ADC_ResultRightAlign' undefined; assuming 'extern int ADC_ResultRightAlign(
+             -)'
+  138   2          ADC_DisableRepeatConv();            //ژҕADCؔ֯טشתۻ٦Ŝ
+*** WARNING C140 IN LINE 138 OF ADC_Init.c: 'ADC_DisableRepeatConv' undefined; assuming 'extern int ADC_DisableRepeatCon
+             -v()'
+  139   2      
+  140   2          ADC_SetCSSetupCycles(ADC_STPCYC);   //ʨ׃ADCͨրѡձݨbʱݤ
+*** ERROR C67 IN LINE 140 OF ADC_Init.c: 'ADC_STPCYC': undefined identifier
+*** WARNING C140 IN LINE 140 OF ADC_Init.c: 'ADC_SetCSSetupCycles' undefined; assuming 'extern int ADC_SetCSSetupCycles(
+             -)'
+  141   2          ADC_SetCSHoldCycles(ADC_HLDCYC);    //ʨ׃ADCͨրѡձѣԖʱݤ
+*** ERROR C67 IN LINE 141 OF ADC_Init.c: 'ADC_HLDCYC': undefined identifier
+*** WARNING C140 IN LINE 141 OF ADC_Init.c: 'ADC_SetCSHoldCycles' undefined; assuming 'extern int ADC_SetCSHoldCycles()'
+  142   2          ADC_SetSampleDutyCycles(ADC_SMPCYC); //ʨ׃ADCͨրӉҹʱݤ
+*** ERROR C67 IN LINE 142 OF ADC_Init.c: 'ADC_SMPCYC': undefined identifier
+*** WARNING C140 IN LINE 142 OF ADC_Init.c: 'ADC_SetSampleDutyCycles' undefined; assuming 'extern int ADC_SetSampleDutyC
+             -ycles()'
+  143   2      
+  144   2      
+  145   2          ADC_ActiveChannel(1);               //ѡձADCͨր
+*** WARNING C140 IN LINE 145 OF ADC_Init.c: 'ADC_ActiveChannel' undefined; assuming 'extern int ADC_ActiveChannel()'
+*** WARNING C95 IN LINE 145 OF ADC_Init.c: 'ADC_ActiveChannel': too many actual parameters
+  146   2          ADC_Enable();                       //ʹŜADC٦Ŝ
+*** WARNING C140 IN LINE 146 OF ADC_Init.c: 'ADC_Enable' undefined; assuming 'extern int ADC_Enable()'
+  147   2      
+  148   2          //<<AICUBE_USER_ADC_INITIAL_BEGIN>>
+  149   2          // ՚ՋͭݓԃۧԵʼۯպë  
+  150   2          //<<AICUBE_USER_ADC_INITIAL_END>>
+  151   2      }
+  152   1      
+  153   1      ////////////////////////////////////////
+  154   1      // ܱȡADCתۻޡڻگ˽
+  155   1      // ɫࠚӎ˽: ch (ADCͨրѡձ)
+  156   1      // گ˽׵ܘ: ADCתۻޡڻ
+  157   1      ////////////////////////////////////////
+  158   1      uint16_t ADC_Convert(uint8_t ch)
+*** ERROR C76 IN LINE 158 OF ADC_Init.c: formal parameter ignored
+*** ERROR C25 IN LINE 158 OF ADC_Init.c: syntax error near 'ch'
+  159   1      {
+*** ERROR C42 IN LINE 159 OF ADC_Init.c: 'ADC_Convert': not in formal parameter list
+  160   1          uint16_t res;                       //֨ӥѣզADCޡڻքҤ
+  161   1      
+  162   1          ADC_ActiveChannel(ch);              //ѡձADCͨր
+  163   1          ADC_Start();                        //ߪʼADCתۻ
+  164   1          while (!ADC_CheckFlag());           //ֈսADCתۻΪԉ
+  165   1          ADC_ClearFlag();                    //ȥԽADCתۻΪԉא׏Ҫ־
+  166   1          res = ADC_ReadResult();             //ׁȡADCתۻޡڻ
+  167   1      
+  168   1          return res;                         //׵ܘADCޡڻ
+  169   1      }
+  170   1      
+  171   1      
+  172   1      
+  173   1      //<<AICUBE_USER_FUNCTION_IMPLEMENT_BEGIN>>
+  174   1      // ՚Ջͭݓԃۧگ˽ʵЖպë  
+  175   1      //<<AICUBE_USER_FUNCTION_IMPLEMENT_END>>
+  176   1      
+  177   1      
+*** ERROR C7 IN LINE 177 OF ADC_Init.c: compilation aborted
+
+C251 COMPILATION COMPLETE.  32 WARNING(S),  37 ERROR(S)
