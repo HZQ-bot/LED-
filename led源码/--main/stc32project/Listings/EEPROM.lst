@@ -1,4 +1,4 @@
-C251 COMPILER V5.60.0,  EEPROM                                                             08/12/26  21:00:01  PAGE 1   
+C251 COMPILER V5.60.0,  EEPROM                                                             10/12/26  12:02:43  PAGE 1   
 
 
 C251 COMPILER V5.60.0, COMPILATION OF MODULE EEPROM
@@ -66,7 +66,7 @@ stmt  level    source
    55   1              IAP_DATA = data_e;                                      //16.2.1规定的，写之前必须把数据放进去
    56   1              
    57   1              IAP_CMD = 2;                                            //010写入命令
-C251 COMPILER V5.60.0,  EEPROM                                                             08/12/26  21:00:01  PAGE 2   
+C251 COMPILER V5.60.0,  EEPROM                                                             10/12/26  12:02:43  PAGE 2   
 
    58   1              IAP_TRIG = 0x5A;                                        //这是16.2.4规定的，照着写吧！
    59   1              IAP_TRIG = 0xA5;

@@ -1,4 +1,4 @@
-C251 COMPILER V5.60.0,  main                                                               08/12/26  21:00:00  PAGE 1   
+C251 COMPILER V5.60.0,  main                                                               10/12/26  12:02:43  PAGE 1   
 
 
 C251 COMPILER V5.60.0, COMPILATION OF MODULE main
@@ -13,168 +13,176 @@ stmt  level    source
     3          #include "Timer0_Init.h"
     4          #include "EEPROM.h"
     5          #include "oled.h"
-    6          #include "bmp.h"
-    7          #include "IO_Init.h"
+    6          #include "IO_Init.h"
+    7          
     8          
-    9          
-   10          sbit LED = P1^0;
-   11          sbit KEY_S1 = P3^2;                                     //S1三档亮度
-   12          sbit KEY_S2 = P0^0;                                     //S2无极调光++
-   13          sbit KEY_S3 = P0^1;                                     //S3无极调光--
-   14          
-   15          volatile unsigned char counter,compare;
-   16          unsigned int main_gear;                         //用于主函数的挡位
-   17          #define EEPROM_ADDR 0x0000      
-   18          
+    9          sbit LED = P1^0;
+   10          sbit KEY_S1 = P3^2;                                     //S1三档亮度
+   11          sbit KEY_S2 = P0^0;                                     //S2无极调光++
+   12          sbit KEY_S3 = P0^1;                                     //S3无极调光--
+   13          
+   14          volatile unsigned char counter,compare;
+   15          
+   16          char display_buf[20];
+   17          
+   18          unsigned char save_compare;
    19          
-   20          void main()
-   21          {
-   22   1              char display_buf[20];
-   23   1              
-   24   1              unsigned char save_compare;
-   25   1              
-   26   1              static unsigned char OLED_refresh_compare = 255;
-   27   1              
-   28   1              WTST = 0;  
-   29   1          EAXFR = 1; 
-   30   1          CKCON = 0; 
-   31   1              
-   32   1              IO_Init();
-   33   1      
-   34   1              
-   35   1              EEPROM_Init();
-   36   1              Timer0_Init();
-   37   1              OLED_Init();
-   38   1              OLED_Clear();
+   20          static unsigned char OLED_refresh_compare = 255;
+   21          
+   22          void Update_OLED(void)
+   23          {
+   24   1              OLED_refresh_compare = compare;
+   25   1              sprintf(display_buf,"%3d%%",(int)compare);
+   26   1              OLED_ShowString(48,2,display_buf,16);
+   27   1      }
+   28          
+   29          #define EEPROM_ADDR 0x0000      
+   30          
+   31          
+   32          void main()
+   33          {
+   34   1      
+   35   1              
+   36   1              WTST = 0;  
+   37   1          EAXFR = 1; 
+   38   1          CKCON = 0; 
    39   1              
-   40   1              
-   41   1              save_compare = EEPROM_Read(EEPROM_ADDR);                //read
+   40   1              IO_Init();
+   41   1      
    42   1              
-   43   1              if (save_compare <= 100)                                                //防止读到乱七八糟的东西，如果是的话就用初始亮度30
-   44   1              {
-   45   2                      compare = save_compare;
-   46   2              }       else  {
-   47   2                      compare = 30;
-   48   2              }
-   49   1              
-   50   1              
-   51   1              
-   52   1              while (1)
-   53   1              {
-   54   2                      //按键S1三档调光
-   55   2                      if (KEY_S1 == 0)
-   56   2                      {
-   57   3                              Delay(10);
-   58   3                              if (KEY_S1 == 0)
-C251 COMPILER V5.60.0,  main                                                               08/12/26  21:00:00  PAGE 2   
+   43   1              EEPROM_Init();
+   44   1              Timer0_Init();
+   45   1              
+   46   1              OLED_Init();
+   47   1              OLED_Clear();
+   48   1              OLED_ShowChinese(24,0,0,16);
+   49   1              OLED_ShowChinese(40,0,1,16);
+   50   1              OLED_ShowChinese(56,0,2,16);
+   51   1              OLED_ShowChinese(72,0,3,16);
+   52   1              OLED_ShowChinese(88,0,4,16);
+   53   1              
+   54   1              
+   55   1              save_compare = EEPROM_Read(EEPROM_ADDR);                //read
+   56   1              
+   57   1              if (save_compare <= 100)                                                //防止读到乱七八糟的东西，如果是的话就用初始亮度30
+   58   1              {
+C251 COMPILER V5.60.0,  main                                                               10/12/26  12:02:43  PAGE 2   
 
-   59   3                              {
-   60   4                                      if (compare <30)  {compare = 30;}
-   61   4                                      else if (compare <60)  {compare = 60;}
-   62   4                                      else if (compare <100)  {compare = 100;}
-   63   4                                      else  {compare = 0;}
-   64   4                                      
-   65   4                                      while (KEY_S1 == 0);
-   66   4                                      Delay(10);
-   67   4                                      
-   68   4                                      EEPROM_Write(EEPROM_ADDR,compare);
-   69   4                              }
-   70   3                              
-   71   3                              
-   72   3                      }
-   73   2                      //
-   74   2                      
-   75   2                      //按键S2无极调光++
-   76   2                      if (KEY_S2 == 0)
-   77   2                      {
-   78   3                              Delay(10);
-   79   3                              if (KEY_S2 == 0)
-   80   3                              {
-   81   4                                      while (KEY_S2 == 0)
-   82   4                                      {
-   83   5                                              if (compare < 100)  {compare ++;}
-   84   5                                              Delay(10);
-   85   5                                      
-   86   5                                      }
-   87   4                                      Delay(10);
-   88   4                                      
-   89   4                                      EEPROM_Write(EEPROM_ADDR,compare);
-   90   4                              }
-   91   3                      }
-   92   2                      //
-   93   2                      
-   94   2                      //按键S3无极调光--
-   95   2                      if (KEY_S3 == 0)
-   96   2                      {
-   97   3                              Delay(10);
-   98   3                              if (KEY_S3 == 0)
-   99   3                              {
-  100   4                                      while (KEY_S3 == 0)
-  101   4                                      {
-  102   5                                              if (compare > 0)  {compare --;}
-  103   5                                              Delay(10);
-  104   5                                      
-  105   5                                      }
-  106   4                                      Delay(10);
-  107   4                                      
-  108   4                                      EEPROM_Write(EEPROM_ADDR,compare);
-  109   4                              }
-  110   3                      }
-  111   2                      //
-  112   2                      
-  113   2                      if (compare != OLED_refresh_compare)
-  114   2                      {
-  115   3                              OLED_refresh_compare = compare;
-  116   3                              OLED_Clear();
-  117   3                              OLED_ShowChinese(24,0,0,16);
-  118   3                              OLED_ShowChinese(40,0,1,16);
-  119   3                              OLED_ShowChinese(56,0,2,16);
-  120   3                              OLED_ShowChinese(72,0,3,16);
-  121   3                              OLED_ShowChinese(88,0,4,16);
-  122   3                      
-  123   3                      }
-  124   2                      sprintf (display_buf,"%d %%   ",(int)compare);
-C251 COMPILER V5.60.0,  main                                                               08/12/26  21:00:00  PAGE 3   
+   59   2                      compare = save_compare;
+   60   2              }       else  {
+   61   2                      compare = 30;
+   62   2              }
+   63   1              
+   64   1              
+   65   1              
+   66   1              while (1)
+   67   1              {
+   68   2                      //按键S1三档调光
+   69   2                      if (KEY_S1 == 0)
+   70   2                      {
+   71   3                              Delay(10);
+   72   3                              if (KEY_S1 == 0)
+   73   3                              {
+   74   4                                      if (compare <30)  {compare = 30;}
+   75   4                                      else if (compare <60)  {compare = 60;}
+   76   4                                      else if (compare <100)  {compare = 100;}
+   77   4                                      else  {compare = 0;}
+   78   4                                      
+   79   4                                      while (KEY_S1 == 0);
+   80   4                                      Delay(10);
+   81   4                                      
+   82   4                                      EEPROM_Write(EEPROM_ADDR,compare);
+   83   4                              }
+   84   3                              
+   85   3                              
+   86   3                      }
+   87   2                      //
+   88   2                      
+   89   2                      //按键S2无极调光++
+   90   2                      if (KEY_S2 == 0)
+   91   2                      {
+   92   3                              Delay(10);
+   93   3                              if (KEY_S2 == 0)
+   94   3                              {
+   95   4                                      while (KEY_S2 == 0)
+   96   4                                      {
+   97   5                                              if (compare < 100)  {compare ++;  Update_OLED();}
+   98   5                                              Delay(30);
+   99   5                                      
+  100   5                                      }
+  101   4                                      Delay(10);
+  102   4                                      
+  103   4                                      EEPROM_Write(EEPROM_ADDR,compare);
+  104   4                              }
+  105   3                      }
+  106   2                      //
+  107   2                      
+  108   2                      //按键S3无极调光--
+  109   2                      if (KEY_S3 == 0)
+  110   2                      {
+  111   3                              Delay(10);
+  112   3                              if (KEY_S3 == 0)
+  113   3                              {
+  114   4                                      while (KEY_S3 == 0)
+  115   4                                      {
+  116   5                                              if (compare > 0)  {compare --;  Update_OLED();}
+  117   5                                              Delay(30);
+  118   5                                      
+  119   5                                      }
+  120   4                                      Delay(10);
+  121   4                                      
+  122   4                                      EEPROM_Write(EEPROM_ADDR,compare);
+  123   4                              }
+  124   3                      }
+C251 COMPILER V5.60.0,  main                                                               10/12/26  12:02:43  PAGE 3   
 
-  125   2                      OLED_ShowString(48,2,display_buf,16);
+  125   2                      //
   126   2                      
-  127   2                      
-  128   2              }
-  129   1      }
-  130          
-  131          
-  132          //模板作用：使能定时器0的中断，用于调节LED亮度,并且从该端口输出500hz的pwm
-  133          void Timer0_Isr(void) interrupt 1
-  134          {
-  135   1      
-  136   1              
-  137   1              counter++;
-  138   1              if (counter >= 100)     {counter = 0;}
-  139   1              if (counter < compare)
-  140   1              {
-  141   2                      LED = 1;
-  142   2              }       else {
-  143   2                      LED = 0;
-  144   2              }
-  145   1              
-  146   1      }
-  147          //
-  148          
-  149          
-  150          
-  151          
+  127   2                      if (compare != OLED_refresh_compare)
+  128   2                      {
+  129   3                              OLED_refresh_compare = compare;
+  130   3                              sprintf (display_buf,"%3d%%",(int)compare);
+  131   3                              OLED_ShowString(48,2,display_buf,16);
+  132   3                      }
+  133   2                      
+  134   2                      
+  135   2                      
+  136   2              }
+  137   1      }
+  138          
+  139          
+  140          //模板作用：使能定时器0的中断，用于调节LED亮度,并且从该端口输出500hz的pwm
+  141          void Timer0_Isr(void) interrupt 1
+  142          {
+  143   1      
+  144   1              
+  145   1              counter++;
+  146   1              if (counter >= 100)     {counter = 0;}
+  147   1              if (counter < compare)
+  148   1              {
+  149   2                      LED = 1;
+  150   2              }       else {
+  151   2                      LED = 0;
+  152   2              }
+  153   1              
+  154   1      }
+  155          //
+  156          
+  157          
+  158          
+  159          
 
 
 Module Information          Static   Overlayable
 ------------------------------------------------
-  code size            =       516     ------
-  ecode size           =       504     ------
+  code size            =         4     ------
+  ecode size           =       567     ------
   data size            =    ------     ------
   idata size           =    ------     ------
   pdata size           =    ------     ------
   xdata size           =    ------     ------
   xdata-const size     =    ------     ------
-  edata size           =         5         20
+  edata size           =        24     ------
   bit size             =    ------     ------
   ebit size            =    ------     ------
   bitaddressable size  =    ------     ------
@@ -182,7 +190,7 @@ Module Information          Static   Overlayable
   far data size        =    ------     ------
   huge data size       =    ------     ------
   const size           =    ------     ------
-  hconst size          =        16     ------
+  hconst size          =        13     ------
 End of Module Information.
 
 

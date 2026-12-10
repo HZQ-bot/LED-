@@ -370,11 +370,6 @@
               <FilePath>.\oledfont.h</FilePath>
             </File>
             <File>
-              <FileName>bmp.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\bmp.h</FilePath>
-            </File>
-            <File>
               <FileName>IO_Init.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\IO_Init.c</FilePath>

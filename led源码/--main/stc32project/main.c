@@ -3,7 +3,6 @@
 #include "Timer0_Init.h"
 #include "EEPROM.h"
 #include "oled.h"
-#include "bmp.h"
 #include "IO_Init.h"
 
 
@@ -13,17 +12,26 @@ sbit KEY_S2 = P0^0;					//S2无极调光++
 sbit KEY_S3 = P0^1;					//S3无极调光--
 
 volatile unsigned char counter,compare;
-unsigned int main_gear;				//用于主函数的挡位
+
+char display_buf[20];
+
+unsigned char save_compare;
+
+static unsigned char OLED_refresh_compare = 255;
+
+void Update_OLED(void)
+{
+	OLED_refresh_compare = compare;
+	sprintf(display_buf,"%3d%%",(int)compare);
+	OLED_ShowString(48,2,display_buf,16);
+}
+
 #define EEPROM_ADDR 0x0000	
 
 
 void main()
 {
-	char display_buf[20];
-	
-	unsigned char save_compare;
-	
-	static unsigned char OLED_refresh_compare = 255;
+
 	
 	WTST = 0;  
     EAXFR = 1; 
@@ -34,8 +42,14 @@ void main()
 	
 	EEPROM_Init();
 	Timer0_Init();
+	
 	OLED_Init();
 	OLED_Clear();
+	OLED_ShowChinese(24,0,0,16);
+	OLED_ShowChinese(40,0,1,16);
+	OLED_ShowChinese(56,0,2,16);
+	OLED_ShowChinese(72,0,3,16);
+	OLED_ShowChinese(88,0,4,16);
 	
 	
 	save_compare = EEPROM_Read(EEPROM_ADDR);		//read
@@ -80,8 +94,8 @@ void main()
 			{
 				while (KEY_S2 == 0)
 				{
-					if (compare < 100)  {compare ++;}
-					Delay(10);
+					if (compare < 100)  {compare ++;  Update_OLED();}
+					Delay(30);
 				
 				}
 				Delay(10);
@@ -99,8 +113,8 @@ void main()
 			{
 				while (KEY_S3 == 0)
 				{
-					if (compare > 0)  {compare --;}
-					Delay(10);
+					if (compare > 0)  {compare --;  Update_OLED();}
+					Delay(30);
 				
 				}
 				Delay(10);
@@ -113,16 +127,10 @@ void main()
 		if (compare != OLED_refresh_compare)
 		{
 			OLED_refresh_compare = compare;
-			OLED_Clear();
-			OLED_ShowChinese(24,0,0,16);
-			OLED_ShowChinese(40,0,1,16);
-			OLED_ShowChinese(56,0,2,16);
-			OLED_ShowChinese(72,0,3,16);
-			OLED_ShowChinese(88,0,4,16);
-		
+			sprintf (display_buf,"%3d%%",(int)compare);
+			OLED_ShowString(48,2,display_buf,16);
 		}
-		sprintf (display_buf,"%d %%   ",(int)compare);
-		OLED_ShowString(48,2,display_buf,16);
+		
 		
 		
 	}

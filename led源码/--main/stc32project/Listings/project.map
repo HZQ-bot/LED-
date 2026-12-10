@@ -1,4 +1,4 @@
-L251 LINKER/LOCATER V4.66.93.0                                                          12/08/2026  21:00:01  PAGE 1
+L251 LINKER/LOCATER V4.66.93.0                                                          12/10/2026  12:02:43  PAGE 1
 
 
 L251 LINKER/LOCATER V4.66.93.0, INVOKED BY:
@@ -45,11 +45,11 @@ ACTIVE MEMORY CLASSES OF MODULE:  .\Objects\project (main)
 
 BASE        START       END         USED      MEMORY CLASS
 ==========================================================
-000000H     000000H     000FFFH     00014FH   EDATA
+000000H     000000H     000FFFH     00014EH   EDATA
 000000H     000000H     000FFFH               HDATA
-000000H     FF0000H     FFFFFFH     000016H   HCONST
-000000H     FF0000H     FFFFFFH     000B77H   ECODE
-FF0000H     FF0000H     FFFFFFH     000AFFH   CODE
+000000H     FF0000H     FFFFFFH     000013H   HCONST
+000000H     FF0000H     FFFFFFH     000BB6H   ECODE
+FF0000H     FF0000H     FFFFFFH     0008FFH   CODE
 000000H     000000H     00007FH     000008H   DATA
 
 
@@ -59,34 +59,32 @@ MEMORY MAP OF MODULE:  .\Objects\project (main)
 START     STOP      LENGTH    ALIGN  RELOC    MEMORY CLASS   SEGMENT NAME
 =========================================================================
 000000H   000007H   000008H   ---    AT..     DATA           "REG BANK 0"
-000008H   000043H   00003CH   BYTE   UNIT     EDATA          _EDATA_GROUP_
-000044H   00004BH   000008H   BYTE   UNIT     EDATA          ?ED?OLED_DRAWBMP??OLED
-00004CH   000051H   000006H   BYTE   UNIT     EDATA          ?ED?OLED_SHOWNUM??OLED
-000052H   000056H   000005H   BYTE   UNIT     EDATA          ?ED?MAIN
-000057H   000156H   000100H   BYTE   UNIT     EDATA          ?STACK
-000157H   FEFFFFH   FEFEA9H   ---    ---      **GAP**
+000008H   00002FH   000028H   BYTE   UNIT     EDATA          _EDATA_GROUP_
+000030H   000047H   000018H   BYTE   UNIT     EDATA          ?ED?MAIN
+000048H   00004FH   000008H   BYTE   UNIT     EDATA          ?ED?OLED_DRAWBMP??OLED
+000050H   000055H   000006H   BYTE   UNIT     EDATA          ?ED?OLED_SHOWNUM??OLED
+000056H   000155H   000100H   BYTE   UNIT     EDATA          ?STACK
+000156H   FEFFFFH   FEFEAAH   ---    ---      **GAP**
 FF0000H   FF0002H   000003H   ---    OFFS..   CODE           ?CO?start251?4
-FF0003H   FF0009H   000007H   BYTE   UNIT     HCONST         ?C_INITEDATA
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 2
+FF0003H   FF000AH   000008H   BYTE   UNIT     HCONST         ?HC?MAIN
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 2
 
 
-FF000AH   FF000AH   000001H   ---    ---      **GAP**
 FF000BH   FF000EH   000004H   ---    OFFS..   CODE           ?PR?IV?1
 FF000FH   FF08C6H   0008B8H   BYTE   UNIT     CODE           ?CO?OLED
-FF08C7H   FF0AC6H   000200H   BYTE   UNIT     CODE           ?CO?MAIN
-FF0AC7H   FF0AD9H   000013H   BYTE   UNIT     CODE           ?C_C51STARTUP
-FF0ADAH   FF0B02H   000029H   BYTE   UNIT     CODE           ?C_C51STARTUP?2
-FF0B03H   FF0B06H   000004H   BYTE   UNIT     CODE           ?C_C51STARTUP?3
-FF0B07H   FF10B3H   0005ADH   BYTE   INSEG    ECODE          ?PR?OLED
-FF10B4H   FF13D9H   000326H   BYTE   INSEG    ECODE          ?C?LIB_CODE?
-FF13DAH   FF15D1H   0001F8H   BYTE   INSEG    ECODE          ?PR?MAIN
-FF15D2H   FF162AH   000059H   BYTE   INSEG    ECODE          ?PR?EEPROM
-FF162BH   FF1643H   000019H   BYTE   INSEG    ECODE          ?PR?IO_INIT
-FF1644H   FF165AH   000017H   BYTE   INSEG    ECODE          ?PR?DELAY
-FF165BH   FF166FH   000015H   BYTE   INSEG    ECODE          ?PR?TIMER0_INIT
-FF1670H   FF167DH   00000EH   BYTE   INSEG    ECODE          ?PR?STRLEN_
-FF167EH   FF1688H   00000BH   BYTE   UNIT     HCONST         ?HC?MAIN
-FF1689H   FF168CH   000004H   BYTE   INSEG    HCONST         ?HC?PRINTF
+FF08C7H   FF08D9H   000013H   BYTE   UNIT     CODE           ?C_C51STARTUP
+FF08DAH   FF0902H   000029H   BYTE   UNIT     CODE           ?C_C51STARTUP?2
+FF0903H   FF0906H   000004H   BYTE   UNIT     CODE           ?C_C51STARTUP?3
+FF0907H   FF0EB3H   0005ADH   BYTE   INSEG    ECODE          ?PR?OLED
+FF0EB4H   FF11D9H   000326H   BYTE   INSEG    ECODE          ?C?LIB_CODE?
+FF11DAH   FF1410H   000237H   BYTE   INSEG    ECODE          ?PR?MAIN
+FF1411H   FF1469H   000059H   BYTE   INSEG    ECODE          ?PR?EEPROM
+FF146AH   FF1482H   000019H   BYTE   INSEG    ECODE          ?PR?IO_INIT
+FF1483H   FF1499H   000017H   BYTE   INSEG    ECODE          ?PR?DELAY
+FF149AH   FF14AEH   000015H   BYTE   INSEG    ECODE          ?PR?TIMER0_INIT
+FF14AFH   FF14BCH   00000EH   BYTE   INSEG    ECODE          ?PR?STRLEN_
+FF14BDH   FF14C3H   000007H   BYTE   UNIT     HCONST         ?C_INITEDATA
+FF14C4H   FF14C7H   000004H   BYTE   INSEG    HCONST         ?HC?PRINTF
 
 
 
@@ -112,16 +110,17 @@ main?/main                    ----- -----
   +--> SPRINTF?/SPRINTF?
   +--> strlen??/STRLEN?
 
-_m?/main                      0008H 001BH
+_m?/main                      ----- -----
   +--> IO_Init?/IO_Init
   +--> EEPROM_Init?/EEPROM
   +--> Timer0_Init?/Timer0_Init
   +--> OLED_Init?/oled
   +--> OLED_Clear?/oled
+  +--> OLED_ShowChinese?/oled
   +--> EEPROM_Read?/EEPROM
   +--> Delay?/Delay
   +--> EEPROM_Write?/EEPROM
-  +--> OLED_ShowChinese?/oled
+  +--> Update_OLED?/main
   +--> SPRINTF?/SPRINTF?
   +--> OLED_ShowString?/oled
 
@@ -135,10 +134,10 @@ OLED_Init?/oled               ----- -----
   +--> OLED_WR_Byte?/oled
   +--> OLED_Clear?/oled
 
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 3
-
-
 OLED_WR_Byte?/oled            ----- -----
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 3
+
+
   +--> I2C_Start?/oled
   +--> Send_Byte?/oled
   +--> I2C_WaitAck?/oled
@@ -161,20 +160,24 @@ I2C_Stop?/oled                ----- -----
 OLED_Clear?/oled              ----- -----
   +--> OLED_WR_Byte?/oled
 
-EEPROM_Read?/EEPROM           ----- -----
-
-Delay?/Delay                  ----- -----
-
-EEPROM_Write?/EEPROM          ----- -----
-
-OLED_ShowChinese?/oled        001CH 001FH
+OLED_ShowChinese?/oled        0008H 000BH
   +--> OLED_Set_Pos?/oled
   +--> OLED_WR_Byte?/oled
 
 OLED_Set_Pos?/oled            ----- -----
   +--> OLED_WR_Byte?/oled
 
-SPRINTF?/SPRINTF?             001CH 0043H
+EEPROM_Read?/EEPROM           ----- -----
+
+Delay?/Delay                  ----- -----
+
+EEPROM_Write?/EEPROM          ----- -----
+
+Update_OLED?/main             ----- -----
+  +--> SPRINTF?/SPRINTF?
+  +--> OLED_ShowString?/oled
+
+SPRINTF?/SPRINTF?             0008H 002FH
   +--> OUT/SPRINTF?
 
 OUT/SPRINTF?                  ----- -----
@@ -182,10 +185,10 @@ OUT/SPRINTF?                  ----- -----
 
 PUTCH/SPRINTF?                ----- -----
 
-OLED_ShowString?/oled         001CH 001FH
+OLED_ShowString?/oled         0008H 000BH
   +--> OLED_ShowChar?/oled
 
-OLED_ShowChar?/oled           0020H 0024H
+OLED_ShowChar?/oled           000CH 0010H
   +--> OLED_Set_Pos?/oled
   +--> OLED_WR_Byte?/oled
 
@@ -200,21 +203,21 @@ strlen??/STRLEN?              ----- -----
 PUBLIC SYMBOLS OF MODULE:  .\Objects\project (main)
 
 
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 4
+
+
       VALUE       CLASS    TYPE      PUBLIC SYMBOL NAME
       =================================================
       000000FFH   NUMBER   ---       ?C?CODESEG
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 4
-
-
-      00FF0ADAH   CODE     ---       ?C?INITEDATA
-      00FF0008H   HCONST   WORD      ?C?INITEDATA_END
-      00FF1133H   ECODE    ---       ?C?PRNFMT?
-      00FF10B4H   ECODE    ---       ?C?SIDIV?
+      00FF08DAH   CODE     ---       ?C?INITEDATA
+      00FF14C2H   HCONST   WORD      ?C?INITEDATA_END
+      00FF0F33H   ECODE    ---       ?C?PRNFMT?
+      00FF0EB4H   ECODE    ---       ?C?SIDIV?
       00FF0000H   CODE     ---       ?C?STARTUP?
       00000001H   NUMBER   ---       ?C?XDATASEG
       00FF0000H   CODE     ---       ?C_STARTUP?
-      00000044H   EDATA    ---       ?sprintf??BYTE
-      00FF13F8H   ECODE    ---       _m?
+      00000030H   EDATA    ---       ?sprintf??BYTE
+      00FF122AH   ECODE    ---       _m?
 *SFR* 000000E0H   DATA     BYTE      ACC
 *SFR* 000000BCH   DATA     BYTE      ADC_CONTR
 *SFR* 000000DEH   DATA     BYTE      ADCCFG
@@ -224,25 +227,25 @@ PUBLIC SYMBOLS OF MODULE:  .\Objects\project (main)
 *SFR* 0000008EH   DATA     BYTE      AUXR
 *SFR* 00000097H   DATA     BYTE      AUXR2
 *SFR* 000000F0H   DATA     BYTE      B
-      00FF08C7H   CODE     ---       BMP1
 *SFR* 000000F1H   DATA     BYTE      CANICR
 *SFR* 000000EAH   DATA     BYTE      CKCON
 *SFR* 000000E6H   DATA     BYTE      CMPCR1
 *SFR* 000000E7H   DATA     BYTE      CMPCR2
-      00000055H   EDATA    BYTE      compare
-      00000052H   EDATA    BYTE      counter
-      00FF1644H   ECODE    ---       Delay?
-      00FF0B07H   ECODE    ---       delay_ms?
+      00000046H   EDATA    BYTE      compare
+      00000030H   EDATA    BYTE      counter
+      00FF1483H   ECODE    ---       Delay?
+      00FF0907H   ECODE    ---       delay_ms?
+      00000031H   EDATA    ---       display_buf
 *SFR* 000000A8H.7 DATA     BIT       EA
 *SFR* 000000BAH.7 DATA     BIT       EAXFR
-      00FF15D2H   ECODE    ---       EEPROM_Init?
-      00FF15D9H   ECODE    ---       EEPROM_Read?
-      00FF15F7H   ECODE    ---       EEPROM_Write?
+      00FF1411H   ECODE    ---       EEPROM_Init?
+      00FF1418H   ECODE    ---       EEPROM_Read?
+      00FF1436H   ECODE    ---       EEPROM_Write?
 *SFR* 000000A8H.1 DATA     BIT       ET0
       00FF0827H   CODE     ---       Hzk
-      00FF0B7AH   ECODE    ---       I2C_Start?
-      00FF0B8BH   ECODE    ---       I2C_Stop?
-      00FF0B96H   ECODE    ---       I2C_WaitAck?
+      00FF097AH   ECODE    ---       I2C_Start?
+      00FF098BH   ECODE    ---       I2C_Stop?
+      00FF0996H   ECODE    ---       I2C_WaitAck?
 *SFR* 000000F6H   DATA     BYTE      IAP_ADDRE
 *SFR* 000000C3H   DATA     BYTE      IAP_ADDRH
 *SFR* 000000C4H   DATA     BYTE      IAP_ADDRL
@@ -253,9 +256,9 @@ PUBLIC SYMBOLS OF MODULE:  .\Objects\project (main)
 *SFR* 000000C6H   DATA     BYTE      IAP_TRIG
 *SFR* 000000A8H   DATA     BYTE      IE
 *SFR* 000000AFH   DATA     BYTE      IE2
-      00FF0B6EH   ECODE    ---       IIC_delay?
+      00FF096EH   ECODE    ---       IIC_delay?
 *SFR* 0000008FH   DATA     BYTE      INTCLKO
-      00FF162BH   ECODE    ---       IO_Init?
+      00FF146AH   ECODE    ---       IO_Init?
 *SFR* 000000B8H   DATA     BYTE      IP
 *SFR* 000000B5H   DATA     BYTE      IP2
 *SFR* 000000B6H   DATA     BYTE      IP2H
@@ -268,27 +271,26 @@ PUBLIC SYMBOLS OF MODULE:  .\Objects\project (main)
 *SFR* 00000080H.1 DATA     BIT       KEY_S3
 *SFR* 00000090H.0 DATA     BIT       LED
 *SFR* 000000F9H   DATA     BYTE      LINICR
-      00FF13DAH   ECODE    ---       main?
-      00000053H   EDATA    WORD      main_gear
-      00FF0C63H   ECODE    ---       OLED_Clear?
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 5
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 5
 
 
-      00FF0B1EH   ECODE    ---       OLED_ColorTurn?
-      00FF0C4BH   ECODE    ---       OLED_Display_Off?
-      00FF0C33H   ECODE    ---       OLED_Display_On?
-      00FF0B3EH   ECODE    ---       OLED_DisplayTurn?
-      00FF0F39H   ECODE    ---       OLED_DrawBMP?
-      00FF0FD2H   ECODE    ---       OLED_Init?
-      00FF0D62H   ECODE    ---       oled_pow?
+      00FF120CH   ECODE    ---       main?
+      00FF0A63H   ECODE    ---       OLED_Clear?
+      00FF091EH   ECODE    ---       OLED_ColorTurn?
+      00FF0A4BH   ECODE    ---       OLED_Display_Off?
+      00FF0A33H   ECODE    ---       OLED_Display_On?
+      00FF093EH   ECODE    ---       OLED_DisplayTurn?
+      00FF0D39H   ECODE    ---       OLED_DrawBMP?
+      00FF0DD2H   ECODE    ---       OLED_Init?
+      00FF0B62H   ECODE    ---       oled_pow?
 *SFR* 000000A0H.1 DATA     BIT       OLED_SCL
 *SFR* 000000A0H.2 DATA     BIT       OLED_SDA
-      00FF0C07H   ECODE    ---       OLED_Set_Pos?
-      00FF0C9DH   ECODE    ---       OLED_ShowChar?
-      00FF0EBCH   ECODE    ---       OLED_ShowChinese?
-      00FF0D79H   ECODE    ---       OLED_ShowNum?
-      00FF0E47H   ECODE    ---       OLED_ShowString?
-      00FF0BD1H   ECODE    ---       OLED_WR_Byte?
+      00FF0A07H   ECODE    ---       OLED_Set_Pos?
+      00FF0A9DH   ECODE    ---       OLED_ShowChar?
+      00FF0CBCH   ECODE    ---       OLED_ShowChinese?
+      00FF0B79H   ECODE    ---       OLED_ShowNum?
+      00FF0C47H   ECODE    ---       OLED_ShowString?
+      00FF09D1H   ECODE    ---       OLED_WR_Byte?
 *SFR* 00000080H   DATA     BYTE      P0
 *SFR* 00000094H   DATA     BYTE      P0M0
 *SFR* 00000093H   DATA     BYTE      P0M1
@@ -314,42 +316,45 @@ PUBLIC SYMBOLS OF MODULE:  .\Objects\project (main)
 *SFR* 0000009AH   DATA     BYTE      S2CON
 *SFR* 000000ACH   DATA     BYTE      S3CON
 *SFR* 000000FDH   DATA     BYTE      S4CON
+      00000047H   EDATA    BYTE      save_compare
 *SFR* 00000098H   DATA     BYTE      SCON
-      00FF0BA8H   ECODE    ---       Send_Byte?
+      00FF09A8H   ECODE    ---       Send_Byte?
 *SFR* 000000CEH   DATA     BYTE      SPCTL
-      00FF10E6H   ECODE    FAR LAB   sprintf?
+      00FF0EE6H   ECODE    FAR LAB   sprintf?
 *SFR* 000000CDH   DATA     BYTE      SPSTAT
-      00FF1670H   ECODE    ---       strlen??
+      00FF14AFH   ECODE    ---       strlen??
 *SFR* 000000DDH   DATA     BYTE      T4T3M
 *SFR* 00000088H   DATA     BYTE      TCON
 *SFR* 00000088H.5 DATA     BIT       TF0
 *SFR* 0000008CH   DATA     BYTE      TH0
-      00FF165BH   ECODE    ---       Timer0_Init?
-      00FF159EH   ECODE    ---       Timer0_Isr?
+      00FF149AH   ECODE    ---       Timer0_Init?
+      00FF13DDH   ECODE    ---       Timer0_Isr?
 *SFR* 0000008AH   DATA     BYTE      TL0
 *SFR* 00000089H   DATA     BYTE      TMOD
 *SFR* 00000088H.4 DATA     BIT       TR0
+      00FF11DAH   ECODE    ---       Update_OLED?
 *SFR* 000000F4H   DATA     BYTE      USBCON
 *SFR* 000000C1H   DATA     BYTE      WDT_CONTR
 *SFR* 000000E9H   DATA     BYTE      WTST
 
 
 
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 6
+
+
 SYMBOL TABLE OF MODULE:  .\Objects\project (main)
 
       VALUE       REP       CLASS    TYPE      SYMBOL NAME
       ====================================================
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 6
-
-
       ---         MODULE    ---      ---       main
-      00FF13DAH   PUBLIC    ECODE    ---       main?
-      00FF159EH   PUBLIC    ECODE    ---       Timer0_Isr?
-      00FF13F8H   PUBLIC    ECODE    ---       _m?
-      00000052H   PUBLIC    EDATA    BYTE      counter
-      00000053H   PUBLIC    EDATA    WORD      main_gear
-      00000055H   PUBLIC    EDATA    BYTE      compare
-      00FF08C7H   PUBLIC    CODE     ---       BMP1
+      00FF120CH   PUBLIC    ECODE    ---       main?
+      00FF13DDH   PUBLIC    ECODE    ---       Timer0_Isr?
+      00FF122AH   PUBLIC    ECODE    ---       _m?
+      00FF11DAH   PUBLIC    ECODE    ---       Update_OLED?
+      00000030H   PUBLIC    EDATA    BYTE      counter
+      00000031H   PUBLIC    EDATA    ---       display_buf
+      00000046H   PUBLIC    EDATA    BYTE      compare
+      00000047H   PUBLIC    EDATA    BYTE      save_compare
       000000D0H   SFRSYM    DATA     BYTE      PSW
       000000BAH.7 SFRSYM    DATA     BIT       EAXFR
       0000009DH   SFRSYM    DATA     BYTE      IRCBAND
@@ -402,120 +407,122 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       000000C0H   SFRSYM    DATA     BYTE      P4
       000000B0H   SFRSYM    DATA     BYTE      P3
       000000A0H   SFRSYM    DATA     BYTE      P2
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 7
+
+
       00000090H   SFRSYM    DATA     BYTE      P1
       00000080H   SFRSYM    DATA     BYTE      P0
+      00000045H   SYMBOL    EDATA    BYTE      OLED_refresh_compare
 
-      00FF13DAH   BLOCK     ECODE    ---       LVL=0
-      00FF13DAH   LINE      ECODE    ---       #20
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 7
-
-
+      00FF11DAH   BLOCK     ECODE    ---       LVL=0
+      00FF11DAH   LINE      ECODE    ---       #22
+      00FF11DAH   LINE      ECODE    ---       #24
+      00FF11E2H   LINE      ECODE    ---       #25
+      00FF11FCH   LINE      ECODE    ---       #26
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF13F8H   BLOCK     ECODE    ---       LVL=0
-      00000008H   SYMBOL    EDATA    ---       display_buf
-      R7          REGSYM    ---      BYTE      save_compare
-      00000056H   SYMBOL    EDATA    BYTE      OLED_refresh_compare
-      00FF13F8H   LINE      ECODE    ---       #20
-      00FF13F8H   LINE      ECODE    ---       #21
-      00FF13F8H   LINE      ECODE    ---       #28
-      00FF13FBH   LINE      ECODE    ---       #29
-      00FF13FEH   LINE      ECODE    ---       #30
-      00FF1401H   LINE      ECODE    ---       #32
-      00FF1405H   LINE      ECODE    ---       #35
-      00FF1409H   LINE      ECODE    ---       #36
-      00FF140DH   LINE      ECODE    ---       #37
-      00FF1411H   LINE      ECODE    ---       #38
-      00FF1415H   LINE      ECODE    ---       #41
-      00FF141DH   LINE      ECODE    ---       #43
-      00FF1422H   LINE      ECODE    ---       #45
-      00FF1426H   LINE      ECODE    ---       #46
-      00FF1428H   LINE      ECODE    ---       #47
-      00FF142EH   LINE      ECODE    ---       #48
-      00FF142EH   LINE      ECODE    ---       #52
-      00FF142EH   LINE      ECODE    ---       #55
-      00FF1434H   LINE      ECODE    ---       #57
-      00FF143CH   LINE      ECODE    ---       #58
-      00FF1442H   LINE      ECODE    ---       #60
-      00FF144FH   LINE      ECODE    ---       #61
-      00FF145CH   LINE      ECODE    ---       #62
-      00FF1469H   LINE      ECODE    ---       #63
-      00FF146EH   LINE      ECODE    ---       #65
-      00FF1474H   LINE      ECODE    ---       #66
-      00FF147CH   LINE      ECODE    ---       #68
-      00FF1486H   LINE      ECODE    ---       #69
-      00FF1486H   LINE      ECODE    ---       #76
-      00FF148CH   LINE      ECODE    ---       #78
-      00FF1494H   LINE      ECODE    ---       #79
-      00FF149AH   LINE      ECODE    ---       #81
-      00FF149CH   LINE      ECODE    ---       #83
-      00FF14AEH   LINE      ECODE    ---       #84
-      00FF14B6H   LINE      ECODE    ---       #86
-      00FF14BCH   LINE      ECODE    ---       #87
-      00FF14C4H   LINE      ECODE    ---       #89
-      00FF14CEH   LINE      ECODE    ---       #90
-      00FF14CEH   LINE      ECODE    ---       #95
-      00FF14D4H   LINE      ECODE    ---       #97
-      00FF14DCH   LINE      ECODE    ---       #98
-      00FF14E2H   LINE      ECODE    ---       #100
-      00FF14E4H   LINE      ECODE    ---       #102
-      00FF14F6H   LINE      ECODE    ---       #103
-      00FF14FEH   LINE      ECODE    ---       #105
-      00FF1504H   LINE      ECODE    ---       #106
-      00FF150CH   LINE      ECODE    ---       #108
-      00FF1516H   LINE      ECODE    ---       #109
-      00FF1516H   LINE      ECODE    ---       #113
-      00FF1520H   LINE      ECODE    ---       #115
-      00FF1528H   LINE      ECODE    ---       #116
-      00FF152CH   LINE      ECODE    ---       #117
-      00FF1539H   LINE      ECODE    ---       #118
-      00FF1547H   LINE      ECODE    ---       #119
-      00FF1555H   LINE      ECODE    ---       #120
-      00FF1563H   LINE      ECODE    ---       #121
-      00FF1571H   LINE      ECODE    ---       #123
-      00FF1571H   LINE      ECODE    ---       #124
-      00FF158BH   LINE      ECODE    ---       #125
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 8
-
-
-      00FF159BH   LINE      ECODE    ---       #128
+      00FF120CH   BLOCK     ECODE    ---       LVL=0
+      00FF120CH   LINE      ECODE    ---       #32
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF159EH   BLOCK     ECODE    ---       LVL=0
-      00FF159EH   LINE      ECODE    ---       #133
-      00FF15A4H   LINE      ECODE    ---       #137
-      00FF15ADH   LINE      ECODE    ---       #138
-      00FF15BBH   LINE      ECODE    ---       #139
-      00FF15C5H   LINE      ECODE    ---       #141
-      00FF15C7H   LINE      ECODE    ---       #142
-      00FF15C9H   LINE      ECODE    ---       #143
-      00FF15CBH   LINE      ECODE    ---       #144
-      00FF15CBH   LINE      ECODE    ---       #146
+      00FF122AH   BLOCK     ECODE    ---       LVL=0
+      00FF122AH   LINE      ECODE    ---       #32
+      00FF122AH   LINE      ECODE    ---       #36
+      00FF122DH   LINE      ECODE    ---       #37
+      00FF1230H   LINE      ECODE    ---       #38
+      00FF1233H   LINE      ECODE    ---       #40
+      00FF1237H   LINE      ECODE    ---       #43
+      00FF123BH   LINE      ECODE    ---       #44
+      00FF123FH   LINE      ECODE    ---       #46
+      00FF1243H   LINE      ECODE    ---       #47
+      00FF1247H   LINE      ECODE    ---       #48
+      00FF1254H   LINE      ECODE    ---       #49
+      00FF1262H   LINE      ECODE    ---       #50
+      00FF1270H   LINE      ECODE    ---       #51
+      00FF127EH   LINE      ECODE    ---       #52
+      00FF128CH   LINE      ECODE    ---       #55
+      00FF1296H   LINE      ECODE    ---       #57
+      00FF129BH   LINE      ECODE    ---       #59
+      00FF12A3H   LINE      ECODE    ---       #60
+      00FF12A5H   LINE      ECODE    ---       #61
+      00FF12ABH   LINE      ECODE    ---       #62
+      00FF12ABH   LINE      ECODE    ---       #66
+      00FF12ABH   LINE      ECODE    ---       #69
+      00FF12B1H   LINE      ECODE    ---       #71
+      00FF12B9H   LINE      ECODE    ---       #72
+      00FF12BFH   LINE      ECODE    ---       #74
+      00FF12CCH   LINE      ECODE    ---       #75
+      00FF12D9H   LINE      ECODE    ---       #76
+      00FF12E6H   LINE      ECODE    ---       #77
+      00FF12EBH   LINE      ECODE    ---       #79
+      00FF12F1H   LINE      ECODE    ---       #80
+      00FF12F9H   LINE      ECODE    ---       #82
+      00FF1303H   LINE      ECODE    ---       #83
+      00FF1303H   LINE      ECODE    ---       #90
+      00FF1309H   LINE      ECODE    ---       #92
+      00FF1311H   LINE      ECODE    ---       #93
+      00FF1317H   LINE      ECODE    ---       #95
+      00FF1319H   LINE      ECODE    ---       #97
+      00FF132FH   LINE      ECODE    ---       #98
+      00FF1337H   LINE      ECODE    ---       #100
+      00FF133DH   LINE      ECODE    ---       #101
+      00FF1345H   LINE      ECODE    ---       #103
+      00FF134FH   LINE      ECODE    ---       #104
+      00FF134FH   LINE      ECODE    ---       #109
+      00FF1355H   LINE      ECODE    ---       #111
+      00FF135DH   LINE      ECODE    ---       #112
+      00FF1363H   LINE      ECODE    ---       #114
+      00FF1365H   LINE      ECODE    ---       #116
+      00FF137BH   LINE      ECODE    ---       #117
+      00FF1383H   LINE      ECODE    ---       #119
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 8
+
+
+      00FF1389H   LINE      ECODE    ---       #120
+      00FF1391H   LINE      ECODE    ---       #122
+      00FF139BH   LINE      ECODE    ---       #123
+      00FF139BH   LINE      ECODE    ---       #127
+      00FF13A8H   LINE      ECODE    ---       #129
+      00FF13B0H   LINE      ECODE    ---       #130
+      00FF13CAH   LINE      ECODE    ---       #131
+      00FF13DAH   LINE      ECODE    ---       #132
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      00FF13DDH   BLOCK     ECODE    ---       LVL=0
+      00FF13DDH   LINE      ECODE    ---       #141
+      00FF13E3H   LINE      ECODE    ---       #145
+      00FF13ECH   LINE      ECODE    ---       #146
+      00FF13FAH   LINE      ECODE    ---       #147
+      00FF1404H   LINE      ECODE    ---       #149
+      00FF1406H   LINE      ECODE    ---       #150
+      00FF1408H   LINE      ECODE    ---       #151
+      00FF140AH   LINE      ECODE    ---       #152
+      00FF140AH   LINE      ECODE    ---       #154
       ---         BLOCKEND  ---      ---       LVL=0
 
       ---         MODULE    ---      ---       Delay
-      00FF1644H   PUBLIC    ECODE    ---       Delay?
+      00FF1483H   PUBLIC    ECODE    ---       Delay?
 
-      00FF1644H   BLOCK     ECODE    ---       LVL=0
+      00FF1483H   BLOCK     ECODE    ---       LVL=0
       WR2         REGSYM    ---      INT       X
-      00FF1646H   BLOCK     ECODE    NEAR LAB  LVL=1
+      00FF1485H   BLOCK     ECODE    NEAR LAB  LVL=1
       DR4         REGSYM    ---      DWORD     i
       WR0         REGSYM    ---      WORD      count
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF1644H   LINE      ECODE    ---       #5
-      00FF1646H   LINE      ECODE    ---       #6
-      00FF1646H   LINE      ECODE    ---       #8
-      00FF1646H   LINE      ECODE    ---       #10
-      00FF164AH   LINE      ECODE    ---       #12
-      00FF164BH   LINE      ECODE    ---       #13
-      00FF164CH   LINE      ECODE    ---       #14
-      00FF1650H   LINE      ECODE    ---       #15
-      00FF1654H   LINE      ECODE    ---       #16
-      00FF165AH   LINE      ECODE    ---       #18
+      00FF1483H   LINE      ECODE    ---       #5
+      00FF1485H   LINE      ECODE    ---       #6
+      00FF1485H   LINE      ECODE    ---       #8
+      00FF1485H   LINE      ECODE    ---       #10
+      00FF1489H   LINE      ECODE    ---       #12
+      00FF148AH   LINE      ECODE    ---       #13
+      00FF148BH   LINE      ECODE    ---       #14
+      00FF148FH   LINE      ECODE    ---       #15
+      00FF1493H   LINE      ECODE    ---       #16
+      00FF1499H   LINE      ECODE    ---       #18
       ---         BLOCKEND  ---      ---       LVL=0
 
       ---         MODULE    ---      ---       Timer0_Init
-      00FF165BH   PUBLIC    ECODE    ---       Timer0_Init?
+      00FF149AH   PUBLIC    ECODE    ---       Timer0_Init?
       000000D0H   SFRSYM    DATA     BYTE      PSW
       0000009DH   SFRSYM    DATA     BYTE      IRCBAND
       00000097H   SFRSYM    DATA     BYTE      AUXR2
@@ -536,6 +543,9 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       000000FFH   SFRSYM    DATA     BYTE      RSTCFG
       00000088H.5 SFRSYM    DATA     BIT       TF0
       000000A8H.1 SFRSYM    DATA     BIT       ET0
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 9
+
+
       000000E0H   SFRSYM    DATA     BYTE      ACC
       000000C7H   SFRSYM    DATA     BYTE      IAP_CONTR
       000000F9H   SFRSYM    DATA     BYTE      LINICR
@@ -543,9 +553,6 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       000000F0H   SFRSYM    DATA     BYTE      B
       000000AFH   SFRSYM    DATA     BYTE      IE2
       00000088H   SFRSYM    DATA     BYTE      TCON
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 9
-
-
       00000089H   SFRSYM    DATA     BYTE      TMOD
       00000098H   SFRSYM    DATA     BYTE      SCON
       000000F1H   SFRSYM    DATA     BYTE      CANICR
@@ -573,23 +580,23 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       00000090H   SFRSYM    DATA     BYTE      P1
       00000080H   SFRSYM    DATA     BYTE      P0
 
-      00FF165BH   BLOCK     ECODE    ---       LVL=0
-      00FF165BH   LINE      ECODE    ---       #6
-      00FF165BH   LINE      ECODE    ---       #8
-      00FF165EH   LINE      ECODE    ---       #9
-      00FF1661H   LINE      ECODE    ---       #10
-      00FF1664H   LINE      ECODE    ---       #11
-      00FF1667H   LINE      ECODE    ---       #12
-      00FF1669H   LINE      ECODE    ---       #13
-      00FF166BH   LINE      ECODE    ---       #14
-      00FF166DH   LINE      ECODE    ---       #15
-      00FF166FH   LINE      ECODE    ---       #16
+      00FF149AH   BLOCK     ECODE    ---       LVL=0
+      00FF149AH   LINE      ECODE    ---       #6
+      00FF149AH   LINE      ECODE    ---       #8
+      00FF149DH   LINE      ECODE    ---       #9
+      00FF14A0H   LINE      ECODE    ---       #10
+      00FF14A3H   LINE      ECODE    ---       #11
+      00FF14A6H   LINE      ECODE    ---       #12
+      00FF14A8H   LINE      ECODE    ---       #13
+      00FF14AAH   LINE      ECODE    ---       #14
+      00FF14ACH   LINE      ECODE    ---       #15
+      00FF14AEH   LINE      ECODE    ---       #16
       ---         BLOCKEND  ---      ---       LVL=0
 
       ---         MODULE    ---      ---       EEPROM
-      00FF15D9H   PUBLIC    ECODE    ---       EEPROM_Read?
-      00FF15F7H   PUBLIC    ECODE    ---       EEPROM_Write?
-      00FF15D2H   PUBLIC    ECODE    ---       EEPROM_Init?
+      00FF1418H   PUBLIC    ECODE    ---       EEPROM_Read?
+      00FF1436H   PUBLIC    ECODE    ---       EEPROM_Write?
+      00FF1411H   PUBLIC    ECODE    ---       EEPROM_Init?
       000000D0H   SFRSYM    DATA     BYTE      PSW
       000000BAH.7 SFRSYM    DATA     BIT       EAXFR
       0000009DH   SFRSYM    DATA     BYTE      IRCBAND
@@ -604,6 +611,9 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       000000DDH   SFRSYM    DATA     BYTE      T4T3M
       000000C1H   SFRSYM    DATA     BYTE      WDT_CONTR
       000000C2H   SFRSYM    DATA     BYTE      IAP_DATA
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 10
+
+
       000000DFH   SFRSYM    DATA     BYTE      IP3
       000000F4H   SFRSYM    DATA     BYTE      USBCON
       000000B5H   SFRSYM    DATA     BYTE      IP2
@@ -611,9 +621,6 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       000000E0H   SFRSYM    DATA     BYTE      ACC
       000000C7H   SFRSYM    DATA     BYTE      IAP_CONTR
       000000F9H   SFRSYM    DATA     BYTE      LINICR
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 10
-
-
       0000008EH   SFRSYM    DATA     BYTE      AUXR
       000000F0H   SFRSYM    DATA     BYTE      B
       000000AFH   SFRSYM    DATA     BYTE      IE2
@@ -650,77 +657,77 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       00000090H   SFRSYM    DATA     BYTE      P1
       00000080H   SFRSYM    DATA     BYTE      P0
 
-      00FF15D2H   BLOCK     ECODE    ---       LVL=0
-      00FF15D2H   LINE      ECODE    ---       #6
-      00FF15D2H   LINE      ECODE    ---       #8
-      00FF15D5H   LINE      ECODE    ---       #9
-      00FF15D8H   LINE      ECODE    ---       #11
+      00FF1411H   BLOCK     ECODE    ---       LVL=0
+      00FF1411H   LINE      ECODE    ---       #6
+      00FF1411H   LINE      ECODE    ---       #8
+      00FF1414H   LINE      ECODE    ---       #9
+      00FF1417H   LINE      ECODE    ---       #11
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF15D9H   BLOCK     ECODE    ---       LVL=0
+      00FF1418H   BLOCK     ECODE    ---       LVL=0
       WR6         REGSYM    ---      WORD      addr
-      00FF15D9H   LINE      ECODE    ---       #13
-      00FF15D9H   LINE      ECODE    ---       #15
-      00FF15DCH   LINE      ECODE    ---       #17
-      00FF15DFH   LINE      ECODE    ---       #18
-      00FF15E3H   LINE      ECODE    ---       #19
-      00FF15E7H   LINE      ECODE    ---       #21
-      00FF15EAH   LINE      ECODE    ---       #23
-      00FF15EDH   LINE      ECODE    ---       #24
-      00FF15F0H   LINE      ECODE    ---       #26
-      00FF15F1H   LINE      ECODE    ---       #28
-      00FF15F4H   LINE      ECODE    ---       #30
-      00FF15F6H   LINE      ECODE    ---       #32
+      00FF1418H   LINE      ECODE    ---       #13
+      00FF1418H   LINE      ECODE    ---       #15
+      00FF141BH   LINE      ECODE    ---       #17
+      00FF141EH   LINE      ECODE    ---       #18
+      00FF1422H   LINE      ECODE    ---       #19
+      00FF1426H   LINE      ECODE    ---       #21
+      00FF1429H   LINE      ECODE    ---       #23
+      00FF142CH   LINE      ECODE    ---       #24
+      00FF142FH   LINE      ECODE    ---       #26
+      00FF1430H   LINE      ECODE    ---       #28
+      00FF1433H   LINE      ECODE    ---       #30
+      00FF1435H   LINE      ECODE    ---       #32
       ---         BLOCKEND  ---      ---       LVL=0
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 11
 
-      00FF15F7H   BLOCK     ECODE    ---       LVL=0
+
+
+      00FF1436H   BLOCK     ECODE    ---       LVL=0
       WR6         REGSYM    ---      WORD      addr
       R5          REGSYM    ---      BYTE      data_e
-      00FF15F7H   LINE      ECODE    ---       #34
-      00FF15F9H   LINE      ECODE    ---       #36
-      00FF15FBH   LINE      ECODE    ---       #38
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 11
-
-
-      00FF15FEH   LINE      ECODE    ---       #41
-      00FF1601H   LINE      ECODE    ---       #42
-      00FF1605H   LINE      ECODE    ---       #43
-      00FF1608H   LINE      ECODE    ---       #45
-      00FF160BH   LINE      ECODE    ---       #47
-      00FF160EH   LINE      ECODE    ---       #48
-      00FF1611H   LINE      ECODE    ---       #51
-      00FF1614H   LINE      ECODE    ---       #52
-      00FF1616H   LINE      ECODE    ---       #53
-      00FF1619H   LINE      ECODE    ---       #55
-      00FF161CH   LINE      ECODE    ---       #57
-      00FF161FH   LINE      ECODE    ---       #58
-      00FF1622H   LINE      ECODE    ---       #59
-      00FF1625H   LINE      ECODE    ---       #61
-      00FF1628H   LINE      ECODE    ---       #63
-      00FF162AH   LINE      ECODE    ---       #64
+      00FF1436H   LINE      ECODE    ---       #34
+      00FF1438H   LINE      ECODE    ---       #36
+      00FF143AH   LINE      ECODE    ---       #38
+      00FF143DH   LINE      ECODE    ---       #41
+      00FF1440H   LINE      ECODE    ---       #42
+      00FF1444H   LINE      ECODE    ---       #43
+      00FF1447H   LINE      ECODE    ---       #45
+      00FF144AH   LINE      ECODE    ---       #47
+      00FF144DH   LINE      ECODE    ---       #48
+      00FF1450H   LINE      ECODE    ---       #51
+      00FF1453H   LINE      ECODE    ---       #52
+      00FF1455H   LINE      ECODE    ---       #53
+      00FF1458H   LINE      ECODE    ---       #55
+      00FF145BH   LINE      ECODE    ---       #57
+      00FF145EH   LINE      ECODE    ---       #58
+      00FF1461H   LINE      ECODE    ---       #59
+      00FF1464H   LINE      ECODE    ---       #61
+      00FF1467H   LINE      ECODE    ---       #63
+      00FF1469H   LINE      ECODE    ---       #64
       ---         BLOCKEND  ---      ---       LVL=0
 
       ---         MODULE    ---      ---       oled
-      00FF0C33H   PUBLIC    ECODE    ---       OLED_Display_On?
-      00FF0BA8H   PUBLIC    ECODE    ---       Send_Byte?
-      00FF0B3EH   PUBLIC    ECODE    ---       OLED_DisplayTurn?
-      00FF0FD2H   PUBLIC    ECODE    ---       OLED_Init?
-      00FF0E47H   PUBLIC    ECODE    ---       OLED_ShowString?
-      00FF0BD1H   PUBLIC    ECODE    ---       OLED_WR_Byte?
-      00FF0C9DH   PUBLIC    ECODE    ---       OLED_ShowChar?
-      00FF0B7AH   PUBLIC    ECODE    ---       I2C_Start?
-      00FF0B1EH   PUBLIC    ECODE    ---       OLED_ColorTurn?
-      00FF0B96H   PUBLIC    ECODE    ---       I2C_WaitAck?
-      00FF0B8BH   PUBLIC    ECODE    ---       I2C_Stop?
-      00FF0C07H   PUBLIC    ECODE    ---       OLED_Set_Pos?
-      00FF0B6EH   PUBLIC    ECODE    ---       IIC_delay?
-      00FF0B07H   PUBLIC    ECODE    ---       delay_ms?
-      00FF0D79H   PUBLIC    ECODE    ---       OLED_ShowNum?
-      00FF0C4BH   PUBLIC    ECODE    ---       OLED_Display_Off?
-      00FF0D62H   PUBLIC    ECODE    ---       oled_pow?
-      00FF0EBCH   PUBLIC    ECODE    ---       OLED_ShowChinese?
-      00FF0C63H   PUBLIC    ECODE    ---       OLED_Clear?
-      00FF0F39H   PUBLIC    ECODE    ---       OLED_DrawBMP?
+      00FF0A33H   PUBLIC    ECODE    ---       OLED_Display_On?
+      00FF09A8H   PUBLIC    ECODE    ---       Send_Byte?
+      00FF093EH   PUBLIC    ECODE    ---       OLED_DisplayTurn?
+      00FF0DD2H   PUBLIC    ECODE    ---       OLED_Init?
+      00FF0C47H   PUBLIC    ECODE    ---       OLED_ShowString?
+      00FF09D1H   PUBLIC    ECODE    ---       OLED_WR_Byte?
+      00FF0A9DH   PUBLIC    ECODE    ---       OLED_ShowChar?
+      00FF097AH   PUBLIC    ECODE    ---       I2C_Start?
+      00FF091EH   PUBLIC    ECODE    ---       OLED_ColorTurn?
+      00FF0996H   PUBLIC    ECODE    ---       I2C_WaitAck?
+      00FF098BH   PUBLIC    ECODE    ---       I2C_Stop?
+      00FF0A07H   PUBLIC    ECODE    ---       OLED_Set_Pos?
+      00FF096EH   PUBLIC    ECODE    ---       IIC_delay?
+      00FF0907H   PUBLIC    ECODE    ---       delay_ms?
+      00FF0B79H   PUBLIC    ECODE    ---       OLED_ShowNum?
+      00FF0A4BH   PUBLIC    ECODE    ---       OLED_Display_Off?
+      00FF0B62H   PUBLIC    ECODE    ---       oled_pow?
+      00FF0CBCH   PUBLIC    ECODE    ---       OLED_ShowChinese?
+      00FF0A63H   PUBLIC    ECODE    ---       OLED_Clear?
+      00FF0D39H   PUBLIC    ECODE    ---       OLED_DrawBMP?
       00FF000FH   PUBLIC    CODE     ---       asc2_0806
       00FF0237H   PUBLIC    CODE     ---       asc2_1608
       00FF0827H   PUBLIC    CODE     ---       Hzk
@@ -740,6 +747,9 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       000000DFH   SFRSYM    DATA     BYTE      IP3
       000000F4H   SFRSYM    DATA     BYTE      USBCON
       000000B5H   SFRSYM    DATA     BYTE      IP2
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 12
+
+
       000000FFH   SFRSYM    DATA     BYTE      RSTCFG
       000000E0H   SFRSYM    DATA     BYTE      ACC
       000000C7H   SFRSYM    DATA     BYTE      IAP_CONTR
@@ -747,9 +757,6 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       0000008EH   SFRSYM    DATA     BYTE      AUXR
       000000F0H   SFRSYM    DATA     BYTE      B
       000000AFH   SFRSYM    DATA     BYTE      IE2
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 12
-
-
       00000088H   SFRSYM    DATA     BYTE      TCON
       00000089H   SFRSYM    DATA     BYTE      TMOD
       00000098H   SFRSYM    DATA     BYTE      SCON
@@ -777,349 +784,349 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       00000090H   SFRSYM    DATA     BYTE      P1
       00000080H   SFRSYM    DATA     BYTE      P0
 
-      00FF0B07H   BLOCK     ECODE    ---       LVL=0
+      00FF0907H   BLOCK     ECODE    ---       LVL=0
       WR2         REGSYM    ---      WORD      ms
-      00FF0B09H   BLOCK     ECODE    NEAR LAB  LVL=1
+      00FF0909H   BLOCK     ECODE    NEAR LAB  LVL=1
       WR0         REGSYM    ---      WORD      a
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF0B07H   LINE      ECODE    ---       #5
-      00FF0B09H   LINE      ECODE    ---       #6
-      00FF0B09H   LINE      ECODE    ---       #8
-      00FF0B0BH   LINE      ECODE    ---       #10
-      00FF0B0FH   LINE      ECODE    ---       #11
-      00FF0B17H   LINE      ECODE    ---       #12
-      00FF0B19H   LINE      ECODE    ---       #13
-      00FF0B1DH   LINE      ECODE    ---       #14
-      00FF0B1DH   LINE      ECODE    ---       #15
+      00FF0907H   LINE      ECODE    ---       #5
+      00FF0909H   LINE      ECODE    ---       #6
+      00FF0909H   LINE      ECODE    ---       #8
+      00FF090BH   LINE      ECODE    ---       #10
+      00FF090FH   LINE      ECODE    ---       #11
+      00FF0917H   LINE      ECODE    ---       #12
+      00FF0919H   LINE      ECODE    ---       #13
+      00FF091DH   LINE      ECODE    ---       #14
+      00FF091DH   LINE      ECODE    ---       #15
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0B1EH   BLOCK     ECODE    ---       LVL=0
+      00FF091EH   BLOCK     ECODE    ---       LVL=0
       R15         REGSYM    ---      BYTE      i
-      00FF0B1EH   LINE      ECODE    ---       #18
-      00FF0B22H   LINE      ECODE    ---       #20
-      00FF0B26H   LINE      ECODE    ---       #22
-      00FF0B2EH   LINE      ECODE    ---       #23
-      00FF0B2EH   LINE      ECODE    ---       #24
-      00FF0B33H   LINE      ECODE    ---       #26
-      00FF0B3BH   LINE      ECODE    ---       #27
+      00FF091EH   LINE      ECODE    ---       #18
+      00FF0922H   LINE      ECODE    ---       #20
+      00FF0926H   LINE      ECODE    ---       #22
+      00FF092EH   LINE      ECODE    ---       #23
+      00FF092EH   LINE      ECODE    ---       #24
+      00FF0933H   LINE      ECODE    ---       #26
+      00FF093BH   LINE      ECODE    ---       #27
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0B3EH   BLOCK     ECODE    ---       LVL=0
+      00FF093EH   BLOCK     ECODE    ---       LVL=0
       R15         REGSYM    ---      BYTE      i
-      00FF0B3EH   LINE      ECODE    ---       #31
-      00FF0B42H   LINE      ECODE    ---       #33
-      00FF0B46H   LINE      ECODE    ---       #35
-      00FF0B4EH   LINE      ECODE    ---       #36
-      00FF0B56H   LINE      ECODE    ---       #37
-      00FF0B56H   LINE      ECODE    ---       #38
-      00FF0B5BH   LINE      ECODE    ---       #40
-      00FF0B63H   LINE      ECODE    ---       #41
-      00FF0B6BH   LINE      ECODE    ---       #42
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 13
+      00FF093EH   LINE      ECODE    ---       #31
+      00FF0942H   LINE      ECODE    ---       #33
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 13
 
 
+      00FF0946H   LINE      ECODE    ---       #35
+      00FF094EH   LINE      ECODE    ---       #36
+      00FF0956H   LINE      ECODE    ---       #37
+      00FF0956H   LINE      ECODE    ---       #38
+      00FF095BH   LINE      ECODE    ---       #40
+      00FF0963H   LINE      ECODE    ---       #41
+      00FF096BH   LINE      ECODE    ---       #42
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0B6EH   BLOCK     ECODE    ---       LVL=0
+      00FF096EH   BLOCK     ECODE    ---       LVL=0
       R10         REGSYM    ---      BYTE      t
-      00FF0B6EH   LINE      ECODE    ---       #46
-      00FF0B6EH   LINE      ECODE    ---       #47
-      00FF0B6EH   LINE      ECODE    ---       #48
-      00FF0B71H   LINE      ECODE    ---       #49
-      00FF0B79H   LINE      ECODE    ---       #50
+      00FF096EH   LINE      ECODE    ---       #46
+      00FF096EH   LINE      ECODE    ---       #47
+      00FF096EH   LINE      ECODE    ---       #48
+      00FF0971H   LINE      ECODE    ---       #49
+      00FF0979H   LINE      ECODE    ---       #50
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0B7AH   BLOCK     ECODE    ---       LVL=0
-      00FF0B7AH   LINE      ECODE    ---       #53
-      00FF0B7AH   LINE      ECODE    ---       #55
-      00FF0B7CH   LINE      ECODE    ---       #56
-      00FF0B7EH   LINE      ECODE    ---       #57
-      00FF0B82H   LINE      ECODE    ---       #58
-      00FF0B84H   LINE      ECODE    ---       #59
-      00FF0B88H   LINE      ECODE    ---       #60
-      00FF0B8AH   LINE      ECODE    ---       #62
+      00FF097AH   BLOCK     ECODE    ---       LVL=0
+      00FF097AH   LINE      ECODE    ---       #53
+      00FF097AH   LINE      ECODE    ---       #55
+      00FF097CH   LINE      ECODE    ---       #56
+      00FF097EH   LINE      ECODE    ---       #57
+      00FF0982H   LINE      ECODE    ---       #58
+      00FF0984H   LINE      ECODE    ---       #59
+      00FF0988H   LINE      ECODE    ---       #60
+      00FF098AH   LINE      ECODE    ---       #62
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0B8BH   BLOCK     ECODE    ---       LVL=0
-      00FF0B8BH   LINE      ECODE    ---       #65
-      00FF0B8BH   LINE      ECODE    ---       #67
-      00FF0B8DH   LINE      ECODE    ---       #68
-      00FF0B8FH   LINE      ECODE    ---       #69
-      00FF0B93H   LINE      ECODE    ---       #70
-      00FF0B95H   LINE      ECODE    ---       #71
+      00FF098BH   BLOCK     ECODE    ---       LVL=0
+      00FF098BH   LINE      ECODE    ---       #65
+      00FF098BH   LINE      ECODE    ---       #67
+      00FF098DH   LINE      ECODE    ---       #68
+      00FF098FH   LINE      ECODE    ---       #69
+      00FF0993H   LINE      ECODE    ---       #70
+      00FF0995H   LINE      ECODE    ---       #71
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0B96H   BLOCK     ECODE    ---       LVL=0
-      00FF0B96H   LINE      ECODE    ---       #74
-      00FF0B96H   LINE      ECODE    ---       #76
-      00FF0B98H   LINE      ECODE    ---       #77
-      00FF0B9CH   LINE      ECODE    ---       #78
-      00FF0B9EH   LINE      ECODE    ---       #79
-      00FF0BA2H   LINE      ECODE    ---       #80
-      00FF0BA4H   LINE      ECODE    ---       #81
+      00FF0996H   BLOCK     ECODE    ---       LVL=0
+      00FF0996H   LINE      ECODE    ---       #74
+      00FF0996H   LINE      ECODE    ---       #76
+      00FF0998H   LINE      ECODE    ---       #77
+      00FF099CH   LINE      ECODE    ---       #78
+      00FF099EH   LINE      ECODE    ---       #79
+      00FF09A2H   LINE      ECODE    ---       #80
+      00FF09A4H   LINE      ECODE    ---       #81
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0BA8H   BLOCK     ECODE    ---       LVL=0
+      00FF09A8H   BLOCK     ECODE    ---       LVL=0
       R15         REGSYM    ---      BYTE      dat
-      00FF0BACH   BLOCK     ECODE    NEAR LAB  LVL=1
+      00FF09ACH   BLOCK     ECODE    NEAR LAB  LVL=1
       R14         REGSYM    ---      BYTE      i
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF0BA8H   LINE      ECODE    ---       #85
-      00FF0BACH   LINE      ECODE    ---       #86
-      00FF0BACH   LINE      ECODE    ---       #88
-      00FF0BAFH   LINE      ECODE    ---       #90
-      00FF0BB1H   LINE      ECODE    ---       #91
-      00FF0BB6H   LINE      ECODE    ---       #93
-      00FF0BB8H   LINE      ECODE    ---       #94
-      00FF0BBAH   LINE      ECODE    ---       #97
-      00FF0BBCH   LINE      ECODE    ---       #98
-      00FF0BBCH   LINE      ECODE    ---       #99
-      00FF0BC0H   LINE      ECODE    ---       #100
-      00FF0BC2H   LINE      ECODE    ---       #101
-      00FF0BC6H   LINE      ECODE    ---       #102
-      00FF0BC8H   LINE      ECODE    ---       #103
-      00FF0BCAH   LINE      ECODE    ---       #104
-      00FF0BCEH   LINE      ECODE    ---       #105
+      00FF09A8H   LINE      ECODE    ---       #85
+      00FF09ACH   LINE      ECODE    ---       #86
+      00FF09ACH   LINE      ECODE    ---       #88
+      00FF09AFH   LINE      ECODE    ---       #90
+      00FF09B1H   LINE      ECODE    ---       #91
+      00FF09B6H   LINE      ECODE    ---       #93
+      00FF09B8H   LINE      ECODE    ---       #94
+      00FF09BAH   LINE      ECODE    ---       #97
+      00FF09BCH   LINE      ECODE    ---       #98
+      00FF09BCH   LINE      ECODE    ---       #99
+      00FF09C0H   LINE      ECODE    ---       #100
+      00FF09C2H   LINE      ECODE    ---       #101
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 14
+
+
+      00FF09C6H   LINE      ECODE    ---       #102
+      00FF09C8H   LINE      ECODE    ---       #103
+      00FF09CAH   LINE      ECODE    ---       #104
+      00FF09CEH   LINE      ECODE    ---       #105
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0BD1H   BLOCK     ECODE    ---       LVL=0
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 14
-
-
+      00FF09D1H   BLOCK     ECODE    ---       LVL=0
       R14         REGSYM    ---      BYTE      dat
       R15         REGSYM    ---      BYTE      mode
-      00FF0BD1H   LINE      ECODE    ---       #108
-      00FF0BD7H   LINE      ECODE    ---       #110
-      00FF0BDBH   LINE      ECODE    ---       #111
-      00FF0BE1H   LINE      ECODE    ---       #112
-      00FF0BE5H   LINE      ECODE    ---       #113
-      00FF0BEDH   LINE      ECODE    ---       #114
-      00FF0BF2H   LINE      ECODE    ---       #115
-      00FF0BF6H   LINE      ECODE    ---       #116
-      00FF0BFCH   LINE      ECODE    ---       #117
-      00FF0C00H   LINE      ECODE    ---       #118
-      00FF0C04H   LINE      ECODE    ---       #119
+      00FF09D1H   LINE      ECODE    ---       #108
+      00FF09D7H   LINE      ECODE    ---       #110
+      00FF09DBH   LINE      ECODE    ---       #111
+      00FF09E1H   LINE      ECODE    ---       #112
+      00FF09E5H   LINE      ECODE    ---       #113
+      00FF09EDH   LINE      ECODE    ---       #114
+      00FF09F2H   LINE      ECODE    ---       #115
+      00FF09F6H   LINE      ECODE    ---       #116
+      00FF09FCH   LINE      ECODE    ---       #117
+      00FF0A00H   LINE      ECODE    ---       #118
+      00FF0A04H   LINE      ECODE    ---       #119
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0C07H   BLOCK     ECODE    ---       LVL=0
+      00FF0A07H   BLOCK     ECODE    ---       LVL=0
       R15         REGSYM    ---      BYTE      x
       R10         REGSYM    ---      BYTE      y
-      00FF0C07H   LINE      ECODE    ---       #122
-      00FF0C0BH   LINE      ECODE    ---       #124
-      00FF0C17H   LINE      ECODE    ---       #125
-      00FF0C26H   LINE      ECODE    ---       #126
-      00FF0C30H   LINE      ECODE    ---       #127
+      00FF0A07H   LINE      ECODE    ---       #122
+      00FF0A0BH   LINE      ECODE    ---       #124
+      00FF0A17H   LINE      ECODE    ---       #125
+      00FF0A26H   LINE      ECODE    ---       #126
+      00FF0A30H   LINE      ECODE    ---       #127
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0C33H   BLOCK     ECODE    ---       LVL=0
-      00FF0C33H   LINE      ECODE    ---       #129
-      00FF0C33H   LINE      ECODE    ---       #131
-      00FF0C3BH   LINE      ECODE    ---       #132
-      00FF0C43H   LINE      ECODE    ---       #133
+      00FF0A33H   BLOCK     ECODE    ---       LVL=0
+      00FF0A33H   LINE      ECODE    ---       #129
+      00FF0A33H   LINE      ECODE    ---       #131
+      00FF0A3BH   LINE      ECODE    ---       #132
+      00FF0A43H   LINE      ECODE    ---       #133
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0C4BH   BLOCK     ECODE    ---       LVL=0
-      00FF0C4BH   LINE      ECODE    ---       #136
-      00FF0C4BH   LINE      ECODE    ---       #138
-      00FF0C53H   LINE      ECODE    ---       #139
-      00FF0C5BH   LINE      ECODE    ---       #140
+      00FF0A4BH   BLOCK     ECODE    ---       LVL=0
+      00FF0A4BH   LINE      ECODE    ---       #136
+      00FF0A4BH   LINE      ECODE    ---       #138
+      00FF0A53H   LINE      ECODE    ---       #139
+      00FF0A5BH   LINE      ECODE    ---       #140
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0C63H   BLOCK     ECODE    ---       LVL=0
-      00FF0C65H   BLOCK     ECODE    NEAR LAB  LVL=1
+      00FF0A63H   BLOCK     ECODE    ---       LVL=0
+      00FF0A65H   BLOCK     ECODE    NEAR LAB  LVL=1
       R15         REGSYM    ---      BYTE      i
       R14         REGSYM    ---      BYTE      n
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF0C63H   LINE      ECODE    ---       #143
-      00FF0C65H   LINE      ECODE    ---       #144
-      00FF0C65H   LINE      ECODE    ---       #146
-      00FF0C67H   LINE      ECODE    ---       #148
-      00FF0C73H   LINE      ECODE    ---       #149
-      00FF0C7AH   LINE      ECODE    ---       #150
-      00FF0C82H   LINE      ECODE    ---       #151
-      00FF0C93H   LINE      ECODE    ---       #152
-      00FF0C9AH   LINE      ECODE    ---       #153
+      00FF0A63H   LINE      ECODE    ---       #143
+      00FF0A65H   LINE      ECODE    ---       #144
+      00FF0A65H   LINE      ECODE    ---       #146
+      00FF0A67H   LINE      ECODE    ---       #148
+      00FF0A73H   LINE      ECODE    ---       #149
+      00FF0A7AH   LINE      ECODE    ---       #150
+      00FF0A82H   LINE      ECODE    ---       #151
+      00FF0A93H   LINE      ECODE    ---       #152
+      00FF0A9AH   LINE      ECODE    ---       #153
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0C9DH   BLOCK     ECODE    ---       LVL=0
+      00FF0A9DH   BLOCK     ECODE    ---       LVL=0
       R13         REGSYM    ---      BYTE      x
       R14         REGSYM    ---      BYTE      y
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 15
+
+
       R10         REGSYM    ---      BYTE      chr
       R15         REGSYM    ---      BYTE      sizey
-      00FF0CA7H   BLOCK     ECODE    NEAR LAB  LVL=1
+      00FF0AA7H   BLOCK     ECODE    NEAR LAB  LVL=1
       R12         REGSYM    ---      BYTE      c
-      00000020H   SYMBOL    EDATA    BYTE      sizex
-      00000021H   SYMBOL    EDATA    WORD      i
-      00000023H   SYMBOL    EDATA    WORD      size1
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 15
-
-
+      0000000CH   SYMBOL    EDATA    BYTE      sizex
+      0000000DH   SYMBOL    EDATA    WORD      i
+      0000000FH   SYMBOL    EDATA    WORD      size1
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF0C9DH   LINE      ECODE    ---       #157
-      00FF0CA7H   LINE      ECODE    ---       #158
-      00FF0CA7H   LINE      ECODE    ---       #159
-      00FF0CB1H   LINE      ECODE    ---       #160
-      00FF0CB7H   LINE      ECODE    ---       #161
-      00FF0CC6H   LINE      ECODE    ---       #162
-      00FF0CE4H   LINE      ECODE    ---       #163
-      00FF0CECH   LINE      ECODE    ---       #164
-      00FF0CF4H   LINE      ECODE    ---       #165
-      00FF0CF8H   LINE      ECODE    ---       #167
-      00FF0D17H   LINE      ECODE    ---       #168
-      00FF0D2BH   LINE      ECODE    ---       #169
-      00FF0D4BH   LINE      ECODE    ---       #171
-      00FF0D4BH   LINE      ECODE    ---       #172
-      00FF0D5FH   LINE      ECODE    ---       #173
+      00FF0A9DH   LINE      ECODE    ---       #157
+      00FF0AA7H   LINE      ECODE    ---       #158
+      00FF0AA7H   LINE      ECODE    ---       #159
+      00FF0AB1H   LINE      ECODE    ---       #160
+      00FF0AB7H   LINE      ECODE    ---       #161
+      00FF0AC6H   LINE      ECODE    ---       #162
+      00FF0AE4H   LINE      ECODE    ---       #163
+      00FF0AECH   LINE      ECODE    ---       #164
+      00FF0AF4H   LINE      ECODE    ---       #165
+      00FF0AF8H   LINE      ECODE    ---       #167
+      00FF0B17H   LINE      ECODE    ---       #168
+      00FF0B2BH   LINE      ECODE    ---       #169
+      00FF0B4BH   LINE      ECODE    ---       #171
+      00FF0B4BH   LINE      ECODE    ---       #172
+      00FF0B5FH   LINE      ECODE    ---       #173
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0D62H   BLOCK     ECODE    ---       LVL=0
+      00FF0B62H   BLOCK     ECODE    ---       LVL=0
       R3          REGSYM    ---      BYTE      m
       R10         REGSYM    ---      BYTE      n
-      00FF0D66H   BLOCK     ECODE    NEAR LAB  LVL=1
+      00FF0B66H   BLOCK     ECODE    NEAR LAB  LVL=1
       WR6         REGSYM    ---      WORD      result
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF0D62H   LINE      ECODE    ---       #175
-      00FF0D66H   LINE      ECODE    ---       #176
-      00FF0D66H   LINE      ECODE    ---       #177
-      00FF0D6AH   LINE      ECODE    ---       #178
-      00FF0D78H   LINE      ECODE    ---       #179
-      00FF0D78H   LINE      ECODE    ---       #180
+      00FF0B62H   LINE      ECODE    ---       #175
+      00FF0B66H   LINE      ECODE    ---       #176
+      00FF0B66H   LINE      ECODE    ---       #177
+      00FF0B6AH   LINE      ECODE    ---       #178
+      00FF0B78H   LINE      ECODE    ---       #179
+      00FF0B78H   LINE      ECODE    ---       #180
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0D79H   BLOCK     ECODE    ---       LVL=0
-      0000004CH   SYMBOL    EDATA    BYTE      x
-      0000004DH   SYMBOL    EDATA    BYTE      y
+      00FF0B79H   BLOCK     ECODE    ---       LVL=0
+      00000050H   SYMBOL    EDATA    BYTE      x
+      00000051H   SYMBOL    EDATA    BYTE      y
       WR14        REGSYM    ---      WORD      num
       R12         REGSYM    ---      BYTE      len
       R13         REGSYM    ---      BYTE      sizey
-      00FF0D89H   BLOCK     ECODE    NEAR LAB  LVL=1
-      0000004EH   SYMBOL    EDATA    BYTE      t
-      0000004FH   SYMBOL    EDATA    BYTE      temp
-      00000050H   SYMBOL    EDATA    BYTE      m
-      00000051H   SYMBOL    EDATA    BYTE      enshow
+      00FF0B89H   BLOCK     ECODE    NEAR LAB  LVL=1
+      00000052H   SYMBOL    EDATA    BYTE      t
+      00000053H   SYMBOL    EDATA    BYTE      temp
+      00000054H   SYMBOL    EDATA    BYTE      m
+      00000055H   SYMBOL    EDATA    BYTE      enshow
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF0D79H   LINE      ECODE    ---       #182
-      00FF0D89H   LINE      ECODE    ---       #183
-      00FF0D89H   LINE      ECODE    ---       #184
-      00FF0D8EH   LINE      ECODE    ---       #185
-      00FF0D92H   LINE      ECODE    ---       #186
-      00FF0D9DH   LINE      ECODE    ---       #187
-      00FF0DA1H   LINE      ECODE    ---       #189
-      00FF0DC1H   LINE      ECODE    ---       #190
-      00FF0DD5H   LINE      ECODE    ---       #192
-      00FF0DDBH   LINE      ECODE    ---       #194
-      00FF0DF8H   LINE      ECODE    ---       #195
-      00FF0DFAH   LINE      ECODE    ---       #196
-      00FF0E00H   LINE      ECODE    ---       #197
-      00FF0E00H   LINE      ECODE    ---       #198
-      00FF0E32H   LINE      ECODE    ---       #199
-      00FF0E44H   LINE      ECODE    ---       #200
+      00FF0B79H   LINE      ECODE    ---       #182
+      00FF0B89H   LINE      ECODE    ---       #183
+      00FF0B89H   LINE      ECODE    ---       #184
+      00FF0B8EH   LINE      ECODE    ---       #185
+      00FF0B92H   LINE      ECODE    ---       #186
+      00FF0B9DH   LINE      ECODE    ---       #187
+      00FF0BA1H   LINE      ECODE    ---       #189
+      00FF0BC1H   LINE      ECODE    ---       #190
+      00FF0BD5H   LINE      ECODE    ---       #192
+      00FF0BDBH   LINE      ECODE    ---       #194
+      00FF0BF8H   LINE      ECODE    ---       #195
+      00FF0BFAH   LINE      ECODE    ---       #196
+      00FF0C00H   LINE      ECODE    ---       #197
+      00FF0C00H   LINE      ECODE    ---       #198
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 16
+
+
+      00FF0C32H   LINE      ECODE    ---       #199
+      00FF0C44H   LINE      ECODE    ---       #200
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0E47H   BLOCK     ECODE    ---       LVL=0
-      0000001CH   SYMBOL    EDATA    BYTE      x
-      0000001DH   SYMBOL    EDATA    BYTE      y
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 16
-
-
+      00FF0C47H   BLOCK     ECODE    ---       LVL=0
+      00000008H   SYMBOL    EDATA    BYTE      x
+      00000009H   SYMBOL    EDATA    BYTE      y
       REG=3       REGSYM    ---      ---       chr
-      0000001EH   SYMBOL    EDATA    BYTE      sizey
-      00FF0E57H   BLOCK     ECODE    NEAR LAB  LVL=1
-      0000001FH   SYMBOL    EDATA    BYTE      j
+      0000000AH   SYMBOL    EDATA    BYTE      sizey
+      00FF0C57H   BLOCK     ECODE    NEAR LAB  LVL=1
+      0000000BH   SYMBOL    EDATA    BYTE      j
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF0E47H   LINE      ECODE    ---       #201
-      00FF0E57H   LINE      ECODE    ---       #202
-      00FF0E57H   LINE      ECODE    ---       #203
-      00FF0E5CH   LINE      ECODE    ---       #204
-      00FF0E5EH   LINE      ECODE    ---       #206
-      00FF0E83H   LINE      ECODE    ---       #207
-      00FF0E98H   LINE      ECODE    ---       #208
-      00FF0EAAH   LINE      ECODE    ---       #209
-      00FF0EB9H   LINE      ECODE    ---       #210
+      00FF0C47H   LINE      ECODE    ---       #201
+      00FF0C57H   LINE      ECODE    ---       #202
+      00FF0C57H   LINE      ECODE    ---       #203
+      00FF0C5CH   LINE      ECODE    ---       #204
+      00FF0C5EH   LINE      ECODE    ---       #206
+      00FF0C83H   LINE      ECODE    ---       #207
+      00FF0C98H   LINE      ECODE    ---       #208
+      00FF0CAAH   LINE      ECODE    ---       #209
+      00FF0CB9H   LINE      ECODE    ---       #210
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0EBCH   BLOCK     ECODE    ---       LVL=0
+      00FF0CBCH   BLOCK     ECODE    ---       LVL=0
       R12         REGSYM    ---      BYTE      x
       R14         REGSYM    ---      BYTE      y
       R13         REGSYM    ---      BYTE      no
       R15         REGSYM    ---      BYTE      sizey
-      00FF0EC6H   BLOCK     ECODE    NEAR LAB  LVL=1
-      0000001CH   SYMBOL    EDATA    WORD      i
-      0000001EH   SYMBOL    EDATA    WORD      size1
+      00FF0CC6H   BLOCK     ECODE    NEAR LAB  LVL=1
+      00000008H   SYMBOL    EDATA    WORD      i
+      0000000AH   SYMBOL    EDATA    WORD      size1
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF0EBCH   LINE      ECODE    ---       #211
-      00FF0EC6H   LINE      ECODE    ---       #212
-      00FF0EC6H   LINE      ECODE    ---       #213
-      00FF0EE8H   LINE      ECODE    ---       #214
-      00FF0EECH   LINE      ECODE    ---       #216
-      00FF0F02H   LINE      ECODE    ---       #217
-      00FF0F22H   LINE      ECODE    ---       #219
-      00FF0F22H   LINE      ECODE    ---       #220
-      00FF0F36H   LINE      ECODE    ---       #221
+      00FF0CBCH   LINE      ECODE    ---       #211
+      00FF0CC6H   LINE      ECODE    ---       #212
+      00FF0CC6H   LINE      ECODE    ---       #213
+      00FF0CE8H   LINE      ECODE    ---       #214
+      00FF0CECH   LINE      ECODE    ---       #216
+      00FF0D02H   LINE      ECODE    ---       #217
+      00FF0D22H   LINE      ECODE    ---       #219
+      00FF0D22H   LINE      ECODE    ---       #220
+      00FF0D36H   LINE      ECODE    ---       #221
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0F39H   BLOCK     ECODE    ---       LVL=0
-      00000044H   SYMBOL    EDATA    BYTE      x
-      00000045H   SYMBOL    EDATA    BYTE      y
-      00000046H   SYMBOL    EDATA    BYTE      sizex
-      00000047H   SYMBOL    EDATA    BYTE      sizey
+      00FF0D39H   BLOCK     ECODE    ---       LVL=0
+      00000048H   SYMBOL    EDATA    BYTE      x
+      00000049H   SYMBOL    EDATA    BYTE      y
+      0000004AH   SYMBOL    EDATA    BYTE      sizex
+      0000004BH   SYMBOL    EDATA    BYTE      sizey
       REG=3       REGSYM    ---      ---       BMP
-      00FF0F4DH   BLOCK     ECODE    NEAR LAB  LVL=1
-      00000048H   SYMBOL    EDATA    WORD      j
-      0000004AH   SYMBOL    EDATA    BYTE      i
-      0000004BH   SYMBOL    EDATA    BYTE      m
+      00FF0D4DH   BLOCK     ECODE    NEAR LAB  LVL=1
+      0000004CH   SYMBOL    EDATA    WORD      j
+      0000004EH   SYMBOL    EDATA    BYTE      i
+      0000004FH   SYMBOL    EDATA    BYTE      m
       ---         BLOCKEND  ---      ---       LVL=1
-      00FF0F39H   LINE      ECODE    ---       #225
-      00FF0F4DH   LINE      ECODE    ---       #226
-      00FF0F4DH   LINE      ECODE    ---       #227
-      00FF0F53H   LINE      ECODE    ---       #229
-      00FF0F73H   LINE      ECODE    ---       #230
-      00FF0F76H   LINE      ECODE    ---       #232
-      00FF0F8CH   LINE      ECODE    ---       #233
-      00FF0F8FH   LINE      ECODE    ---       #235
-      00FF0FA9H   LINE      ECODE    ---       #236
-      00FF0FBCH   LINE      ECODE    ---       #237
-      00FF0FCFH   LINE      ECODE    ---       #238
+      00FF0D39H   LINE      ECODE    ---       #225
+      00FF0D4DH   LINE      ECODE    ---       #226
+      00FF0D4DH   LINE      ECODE    ---       #227
+      00FF0D53H   LINE      ECODE    ---       #229
+      00FF0D73H   LINE      ECODE    ---       #230
+      00FF0D76H   LINE      ECODE    ---       #232
+      00FF0D8CH   LINE      ECODE    ---       #233
+      00FF0D8FH   LINE      ECODE    ---       #235
+      00FF0DA9H   LINE      ECODE    ---       #236
+      00FF0DBCH   LINE      ECODE    ---       #237
+      00FF0DCFH   LINE      ECODE    ---       #238
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 17
+
+
       ---         BLOCKEND  ---      ---       LVL=0
 
-      00FF0FD2H   BLOCK     ECODE    ---       LVL=0
-      00FF0FD2H   LINE      ECODE    ---       #243
-      00FF0FD2H   LINE      ECODE    ---       #249
-      00FF0FDAH   LINE      ECODE    ---       #250
-      00FF0FE1H   LINE      ECODE    ---       #251
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 17
-
-
-      00FF0FE9H   LINE      ECODE    ---       #252
-      00FF0FF1H   LINE      ECODE    ---       #253
-      00FF0FF9H   LINE      ECODE    ---       #254
-      00FF1001H   LINE      ECODE    ---       #255
-      00FF1009H   LINE      ECODE    ---       #256
-      00FF1011H   LINE      ECODE    ---       #257
-      00FF1019H   LINE      ECODE    ---       #258
-      00FF1021H   LINE      ECODE    ---       #259
-      00FF1029H   LINE      ECODE    ---       #260
-      00FF1031H   LINE      ECODE    ---       #261
-      00FF1038H   LINE      ECODE    ---       #262
-      00FF1040H   LINE      ECODE    ---       #263
-      00FF1048H   LINE      ECODE    ---       #264
-      00FF1050H   LINE      ECODE    ---       #265
-      00FF1058H   LINE      ECODE    ---       #266
-      00FF1060H   LINE      ECODE    ---       #267
-      00FF1068H   LINE      ECODE    ---       #268
-      00FF1070H   LINE      ECODE    ---       #269
-      00FF1078H   LINE      ECODE    ---       #270
-      00FF1080H   LINE      ECODE    ---       #271
-      00FF1088H   LINE      ECODE    ---       #272
-      00FF1090H   LINE      ECODE    ---       #273
-      00FF1098H   LINE      ECODE    ---       #274
-      00FF10A0H   LINE      ECODE    ---       #275
-      00FF10A8H   LINE      ECODE    ---       #276
-      00FF10ACH   LINE      ECODE    ---       #277
+      00FF0DD2H   BLOCK     ECODE    ---       LVL=0
+      00FF0DD2H   LINE      ECODE    ---       #243
+      00FF0DD2H   LINE      ECODE    ---       #249
+      00FF0DDAH   LINE      ECODE    ---       #250
+      00FF0DE1H   LINE      ECODE    ---       #251
+      00FF0DE9H   LINE      ECODE    ---       #252
+      00FF0DF1H   LINE      ECODE    ---       #253
+      00FF0DF9H   LINE      ECODE    ---       #254
+      00FF0E01H   LINE      ECODE    ---       #255
+      00FF0E09H   LINE      ECODE    ---       #256
+      00FF0E11H   LINE      ECODE    ---       #257
+      00FF0E19H   LINE      ECODE    ---       #258
+      00FF0E21H   LINE      ECODE    ---       #259
+      00FF0E29H   LINE      ECODE    ---       #260
+      00FF0E31H   LINE      ECODE    ---       #261
+      00FF0E38H   LINE      ECODE    ---       #262
+      00FF0E40H   LINE      ECODE    ---       #263
+      00FF0E48H   LINE      ECODE    ---       #264
+      00FF0E50H   LINE      ECODE    ---       #265
+      00FF0E58H   LINE      ECODE    ---       #266
+      00FF0E60H   LINE      ECODE    ---       #267
+      00FF0E68H   LINE      ECODE    ---       #268
+      00FF0E70H   LINE      ECODE    ---       #269
+      00FF0E78H   LINE      ECODE    ---       #270
+      00FF0E80H   LINE      ECODE    ---       #271
+      00FF0E88H   LINE      ECODE    ---       #272
+      00FF0E90H   LINE      ECODE    ---       #273
+      00FF0E98H   LINE      ECODE    ---       #274
+      00FF0EA0H   LINE      ECODE    ---       #275
+      00FF0EA8H   LINE      ECODE    ---       #276
+      00FF0EACH   LINE      ECODE    ---       #277
       ---         BLOCKEND  ---      ---       LVL=0
 
       ---         MODULE    ---      ---       IO_Init
-      00FF162BH   PUBLIC    ECODE    ---       IO_Init?
+      00FF146AH   PUBLIC    ECODE    ---       IO_Init?
       00000094H   SFRSYM    DATA     BYTE      P0M0
       000000D0H   SFRSYM    DATA     BYTE      PSW
       0000009DH   SFRSYM    DATA     BYTE      IRCBAND
@@ -1148,6 +1155,9 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       000000F1H   SFRSYM    DATA     BYTE      CANICR
       00000087H   SFRSYM    DATA     BYTE      PCON
       000000BCH   SFRSYM    DATA     BYTE      ADC_CONTR
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 18
+
+
       000000E7H   SFRSYM    DATA     BYTE      CMPCR2
       000000E6H   SFRSYM    DATA     BYTE      CMPCR1
       000000DEH   SFRSYM    DATA     BYTE      ADCCFG
@@ -1155,9 +1165,6 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       0000008FH   SFRSYM    DATA     BYTE      INTCLKO
       000000EEH   SFRSYM    DATA     BYTE      IP3H
       000000B6H   SFRSYM    DATA     BYTE      IP2H
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 18
-
-
       000000A8H   SFRSYM    DATA     BYTE      IE
       000000BBH   SFRSYM    DATA     BYTE      P_SW3
       000000BAH   SFRSYM    DATA     BYTE      P_SW2
@@ -1179,13 +1186,13 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       00000092H   SFRSYM    DATA     BYTE      P1M0
       00000093H   SFRSYM    DATA     BYTE      P0M1
 
-      00FF162BH   BLOCK     ECODE    ---       LVL=0
-      00FF162BH   LINE      ECODE    ---       #2
-      00FF162BH   LINE      ECODE    ---       #4
-      00FF1631H   LINE      ECODE    ---       #5
-      00FF1637H   LINE      ECODE    ---       #6
-      00FF163DH   LINE      ECODE    ---       #7
-      00FF1643H   LINE      ECODE    ---       #16
+      00FF146AH   BLOCK     ECODE    ---       LVL=0
+      00FF146AH   LINE      ECODE    ---       #2
+      00FF146AH   LINE      ECODE    ---       #4
+      00FF1470H   LINE      ECODE    ---       #5
+      00FF1476H   LINE      ECODE    ---       #6
+      00FF147CH   LINE      ECODE    ---       #7
+      00FF1482H   LINE      ECODE    ---       #16
       ---         BLOCKEND  ---      ---       LVL=0
 
       ---         MODULE    ---      ---       ?C_START?
@@ -1193,28 +1200,31 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
       00FF0000H   PUBLIC    CODE     ---       ?C_STARTUP?
 
       ---         MODULE    ---      ---       ?C?INITEDATA
-      00FF0ADAH   PUBLIC    CODE     ---       ?C?INITEDATA
+      00FF08DAH   PUBLIC    CODE     ---       ?C?INITEDATA
 
       ---         MODULE    ---      ---       ?C?SIDIV?
-      00FF10B4H   PUBLIC    ECODE    ---       ?C?SIDIV?
+      00FF0EB4H   PUBLIC    ECODE    ---       ?C?SIDIV?
 
       ---         MODULE    ---      ---       SPRINTF?
-      00000044H   PUBLIC    EDATA    ---       ?SPRINTF??BYTE
-      00FF10E6H   PUBLIC    ECODE    FAR LAB   SPRINTF?
+      00000030H   PUBLIC    EDATA    ---       ?SPRINTF??BYTE
+      00FF0EE6H   PUBLIC    ECODE    FAR LAB   SPRINTF?
 
       ---         MODULE    ---      ---       STRLEN?
-      00FF1670H   PUBLIC    ECODE    ---       strlen??
+      00FF14AFH   PUBLIC    ECODE    ---       strlen??
 
       ---         MODULE    ---      ---       ?C?INITEDATA_END
-      00FF0008H   PUBLIC    HCONST   WORD      ?C?INITEDATA_END
+      00FF14C2H   PUBLIC    HCONST   WORD      ?C?INITEDATA_END
 
       ---         MODULE    ---      ---       ?C?PRNFMT?
-      00FF1133H   PUBLIC    ECODE    ---       ?C?PRNFMT?
+      00FF0F33H   PUBLIC    ECODE    ---       ?C?PRNFMT?
 
 
 
 *** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
     NAME:    delay_ms?/oled
+
+L251 LINKER/LOCATER V4.66.93.0                                                        12/10/2026  12:02:43  PAGE 19
+
 
 *** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
     NAME:    OLED_ColorTurn?/oled
@@ -1223,9 +1233,6 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
     NAME:    OLED_DisplayTurn?/oled
 
 *** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
-L251 LINKER/LOCATER V4.66.93.0                                                        12/08/2026  21:00:01  PAGE 19
-
-
     NAME:    OLED_Display_On?/oled
 
 *** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
@@ -1237,5 +1244,5 @@ SYMBOL TABLE OF MODULE:  .\Objects\project (main)
 *** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
     NAME:    OLED_DrawBMP?/oled
 
-Program Size: data=8.0 edata+hdata=335 xdata=0 const=22 code=5750
+Program Size: data=8.0 edata+hdata=334 xdata=0 const=19 code=5301
 L251 RUN COMPLETE.  7 WARNING(S),  0 ERROR(S)
